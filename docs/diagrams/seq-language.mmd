@@ -1,0 +1,40 @@
+sequenceDiagram
+    actor V as Visitor
+    participant S as Language selector
+    participant I as i18n.js
+    participant C as In-memory cache
+    participant H as Hosting (lang/*.json)
+    participant D as DOM
+    participant L as localStorage
+
+    Note over I,L: Page load
+    I->>L: getItem("lang")
+    L-->>I: "ru" or null
+    alt saved language is kk or ru
+        I->>H: GET /lang/ru.json
+        H-->>I: 200 JSON
+        I->>D: apply translations
+    else no saved value or "en"
+        I->>D: keep built-in English (default, FR-04)
+    end
+
+    Note over V,L: Visitor switches language
+    V->>S: click "KZ"
+    S->>I: setLanguage("kk")
+    I->>C: has "kk"?
+    alt not cached
+        I->>H: GET /lang/kk.json
+        alt success
+            H-->>I: 200 JSON
+            I->>C: store "kk"
+        else network error / 404 / invalid JSON
+            H-->>I: error
+            I->>D: keep current text, show aria-live notice
+            I->>S: restore previous selection
+        end
+    end
+    I->>D: replace [data-i18n] text and attributes
+    I->>D: set document.title, meta description, html lang="kk"
+    I->>D: re-translate visible form errors
+    I->>L: setItem("lang", "kk") (try/catch)
+    D-->>V: same section, now in Kazakh

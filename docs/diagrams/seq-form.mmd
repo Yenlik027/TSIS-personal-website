@@ -1,0 +1,27 @@
+sequenceDiagram
+    actor V as Visitor
+    participant F as Form (index.html)
+    participant J as form.js
+    participant I as i18n.js
+    participant A as aria-live region
+    participant M as Visitor's mail client
+
+    V->>F: fill in name, email, message
+    V->>F: press "Send"
+    F->>J: submit event (novalidate)
+    J->>J: preventDefault()
+    J->>J: validate name (2–60), email format, message (10–1000)
+    alt one or more fields invalid
+        J->>I: t("form.errors.emailInvalid") ...
+        I-->>J: message in current language
+        J->>F: show inline errors, aria-invalid="true", store data-error-key
+        J->>A: announce error summary
+        J->>F: move focus to first invalid field
+        F-->>V: submission blocked
+    else all fields valid
+        J->>J: build mailto:y_yerkin@kbtu.kz?subject=...&body=... (URL-encoded)
+        J->>A: announce "Your email app will open..."
+        J->>M: window.location.href = mailto URL
+        M-->>V: email draft opens, pre-filled
+        Note over J,M: No network request from the page, no data stored
+    end

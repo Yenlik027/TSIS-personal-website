@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Yerkin Yenlik — Information Systems student at KBTU</title>
+  <meta name="description" content="Personal website of Yerkin Yenlik: education, completed subjects, activities and future plans." data-i18n-attr="content:meta.description">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/i18n.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-i18n="site.name">Yerkin Yenlik</a>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KZ<span class="visually-hidden" lang="kk"> — Қазақша</span></button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU<span class="visually-hidden" lang="ru"> — Русский</span></button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN<span class="visually-hidden" lang="en"> — English</span></button>
+        </div>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu"
+                data-i18n-attr="aria-label:nav.menuOpen; data-label-open:nav.menuOpen; data-label-close:nav.menuClose">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul id="site-menu" class="site-menu">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#achievements" data-i18n="nav.achievements">Achievements</a></li>
+          <li><a href="#hobbies" data-i18n="nav.hobbies">Hobbies</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <p id="i18n-status" class="notice" role="status" aria-live="polite" hidden data-i18n="system.langLoadError">Could not load the language. Please try again.</p>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- FR-01, FR-16: Home -->
+    <section id="home" class="section hero" aria-labelledby="home-title">
+      <div class="container hero-inner">
+        <!-- Photo placeholder (OI-03). Replace with:
+             <img class="avatar" src="/images/profile.webp" width="200" height="200" alt="Portrait of Yerkin Yenlik" data-i18n-attr="alt:home.photoAlt"> -->
+        <div class="avatar avatar-placeholder" role="img" aria-label="Photo placeholder with the initials of Yerkin Yenlik" data-i18n-attr="aria-label:home.photoAlt">
+          <span aria-hidden="true">YY</span>
+        </div>
+        <div class="hero-text">
+          <h1 id="home-title" data-i18n="home.title">Yerkin Yenlik</h1>
+          <p class="subtitle" data-i18n="home.subtitle">Information Systems student, 3rd year, KBTU</p>
+          <p data-i18n="home.intro">Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.</p>
+          <a class="button" href="#contact" data-i18n="home.cta">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FR-05: Education -->
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <h2 id="education-title" data-i18n="education.title">Education</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-period" data-i18n="education.kbtu.period">2024 – present</span>
+            <div>
+              <h3 data-i18n="education.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+              <p data-i18n="education.kbtu.detail">Information Systems, 3rd year (as of 2026)</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-period">2021 – 2024</span>
+            <div>
+              <h3 data-i18n="education.school.name">Republican Physics and Mathematics School</h3>
+              <p data-i18n="education.school.detail">Almaty</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FR-06: Completed subjects -->
+    <section id="subjects" class="section section-alt" aria-labelledby="subjects-title">
+      <div class="container">
+        <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 data-i18n="subjects.pp.name">Programming Principles</h3>
+            <p data-i18n="subjects.pp.desc">An introductory course on the fundamentals of programming: variables, control flow, functions, basic data structures and problem solving.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="subjects.web.name">Web Development</h3>
+            <p data-i18n="subjects.web.desc">A course on building websites and web applications with HTML, CSS and JavaScript, and on the basics of client–server interaction.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="subjects.db.name">Databases</h3>
+            <p data-i18n="subjects.db.desc">A course on relational databases: data modelling, normalisation and writing SQL queries.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="subjects.oop.name">Object-Oriented Programming</h3>
+            <p data-i18n="subjects.oop.desc">A course on designing programs with classes and objects, including encapsulation, inheritance and polymorphism.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="subjects.calc.name">Calculus</h3>
+            <p data-i18n="subjects.calc.desc">A mathematics course on limits, derivatives and integrals, and their applications.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FR-07: Achievements and extracurricular activities -->
+    <section id="achievements" class="section" aria-labelledby="achievements-title">
+      <div class="container">
+        <h2 id="achievements-title" data-i18n="achievements.title">Achievements and activities</h2>
+
+        <h3 class="subheading" data-i18n="achievements.awardsTitle">Achievements</h3>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-period">2018</span>
+            <div>
+              <h4>Lachin Olympiad Judo</h4>
+              <p data-i18n="achievements.judo">1st place in a club-level judo competition.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subheading" data-i18n="achievements.activitiesTitle">Extracurricular activities</h3>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-period">2022 – 2024</span>
+            <div>
+              <h4>Scolastica</h4>
+              <p data-i18n="achievements.scolastica">School club: helping pupils with mathematics.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-period">2022 – 2024</span>
+            <div>
+              <h4>“Bukhar Zhuray 36”</h4>
+              <p data-i18n="achievements.journal">SMM specialist of the school journal.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-period">2022 – 2024</span>
+            <div>
+              <h4 data-i18n="achievements.volunteersName">Volunteers League of the Republican Physics and Mathematics School</h4>
+              <p data-i18n="achievements.volunteers">Volunteer.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FR-08: Hobbies -->
+    <section id="hobbies" class="section section-alt" aria-labelledby="hobbies-title">
+      <div class="container">
+        <h2 id="hobbies-title" data-i18n="hobbies.title">Hobbies</h2>
+        <ul class="tags">
+          <li class="tag" data-i18n="hobbies.drawing">Drawing</li>
+          <li class="tag" data-i18n="hobbies.volleyball">Volleyball</li>
+          <li class="tag" data-i18n="hobbies.reading">Reading books</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FR-09: Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 data-i18n="projects.site.name">This personal website</h3>
+            <p data-i18n="projects.site.desc">A three-language website (Kazakh, Russian, English) built through a documented AI-assisted engineering process: requirements, design, implementation, testing and deployment.</p>
+          </li>
+        </ul>
+        <p class="muted" data-i18n="projects.more">More projects are coming soon.</p>
+      </div>
+    </section>
+
+    <!-- FR-10: Future plans -->
+    <section id="plans" class="section section-alt" aria-labelledby="plans-title">
+      <div class="container">
+        <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+        <ul class="plan-list">
+          <li data-i18n="plans.ba">Build a career as a business analyst.</li>
+          <li data-i18n="plans.masters">Continue my studies with a master's degree abroad.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FR-11, FR-12, FR-14: Contact, form and privacy -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.intro">The best way to reach me is by email.</p>
+          <p class="email-line">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 6h18v12H3z M3 6l9 7 9-7" />
+            </svg>
+            <a href="mailto:y_yerkin@kbtu.kz">y_yerkin@kbtu.kz</a>
+          </p>
+
+          <h3 data-i18n="privacy.title">Privacy</h3>
+          <p class="privacy-text" data-i18n="privacy.text">This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz.</p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate
+              action="mailto:y_yerkin@kbtu.kz" method="post" enctype="text/plain"
+              aria-labelledby="form-title"
+              data-recipient="y_yerkin@kbtu.kz"
+              data-subject="Message from {name} via the personal website"
+              data-msg-summary="Please correct the highlighted fields."
+              data-msg-handoff="Your email app will open with the message ready to send."
+              data-i18n-attr="data-subject:form.subject; data-msg-summary:form.errors.summary; data-msg-handoff:form.handoff">
+          <h3 id="form-title" data-i18n="form.title">Write a message</h3>
+          <p class="muted" id="form-note" data-i18n="form.note">Nothing is sent from this website: the form opens your own email app.</p>
+
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60"
+                   aria-describedby="cf-name-error"
+                   data-msg-required="Please enter your name."
+                   data-msg-length="Name must be 2–60 characters long."
+                   data-i18n-attr="data-msg-required:form.errors.nameRequired; data-msg-length:form.errors.nameLength">
+            <p id="cf-name-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254"
+                   aria-describedby="cf-email-error"
+                   data-msg-required="Please enter your email address."
+                   data-msg-invalid="Please enter a valid email address, e.g. name@example.com."
+                   data-i18n-attr="data-msg-required:form.errors.emailRequired; data-msg-invalid:form.errors.emailInvalid">
+            <p id="cf-email-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required minlength="10" maxlength="1000"
+                      aria-describedby="cf-message-error"
+                      data-msg-required="Please enter a message."
+                      data-msg-length="Message must be 10–1000 characters long."
+                      data-i18n-attr="data-msg-required:form.errors.messageRequired; data-msg-length:form.errors.messageLength"></textarea>
+            <p id="cf-message-error" class="field-error" hidden></p>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <button type="submit" class="button" data-i18n="form.send">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copyright">© 2026 Yerkin Yenlik</p>
+      <p data-i18n="footer.updated">Last updated: December 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

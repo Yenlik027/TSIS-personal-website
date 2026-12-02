@@ -1,0 +1,66 @@
+classDiagram
+    class IndexPage {
+        <<HTML document>>
+        +header, nav, main, sections, footer
+        +data-i18n keys
+        +built-in English text
+    }
+    class NotFoundPage {
+        <<HTML document>>
+        +link back to Home
+    }
+    class Styles {
+        <<CSS>>
+        +responsive layout
+        +focus styles
+        +@font-face Noto Sans
+    }
+    class I18n {
+        <<JS module: i18n.js>>
+        -currentLang: string
+        -cache: Map
+        +init()
+        +setLanguage(code)
+        +t(key): string
+        -load(code): Promise
+        -apply(dict)
+        -save(code)
+    }
+    class Nav {
+        <<JS module: nav.js>>
+        +toggleMenu()
+        +closeOnLinkClick()
+    }
+    class FormValidator {
+        <<JS module: form.js>>
+        +onSubmit(event)
+        -validate(): errors
+        -showErrors(errors)
+        -retranslateErrors()
+        -openMailClient(data)
+    }
+    class LanguageFile {
+        <<JSON: en / ru / kk>>
+        +meta, nav, home, form, system
+    }
+    class LocalStorage {
+        <<Browser API>>
+        +getItem("lang")
+        +setItem("lang", code)
+    }
+    class MailClient {
+        <<External: visitor's email app>>
+        +opens mailto: draft
+    }
+
+    IndexPage ..> Styles : uses
+    NotFoundPage ..> Styles : uses
+    IndexPage ..> I18n : loads
+    NotFoundPage ..> I18n : loads
+    IndexPage ..> Nav : loads
+    IndexPage ..> FormValidator : loads
+    I18n --> LanguageFile : fetches
+    I18n --> LocalStorage : reads / writes
+    FormValidator --> I18n : t(key) for messages
+    I18n --> FormValidator : notifies on language change
+    FormValidator --> MailClient : mailto hand-off

@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Local secrets and configuration (never commit credentials)
+.env
+.env.*
+*.local
+ftp-config.*
+sftp-config.json
+
+# Original photos with EXIF metadata (keep only the processed profile.webp)
+images/originals/
+*.heic
+*.HEIC
+
+# Local tool output
+.claude/
+node_modules/

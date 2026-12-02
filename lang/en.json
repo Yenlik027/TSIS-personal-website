@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "Yerkin Yenlik — Information Systems student at KBTU",
+    "description": "Personal website of Yerkin Yenlik: education, completed subjects, activities and future plans."
+  },
+  "site": {
+    "name": "Yerkin Yenlik"
+  },
+  "lang": {
+    "label": "Choose language"
+  },
+  "nav": {
+    "skip": "Skip to main content",
+    "label": "Main navigation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "home": "Home",
+    "education": "Education",
+    "subjects": "Subjects",
+    "achievements": "Achievements",
+    "hobbies": "Hobbies",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Yerkin Yenlik",
+    "subtitle": "Information Systems student, 3rd year, KBTU",
+    "intro": "Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.",
+    "photoAlt": "Photo placeholder with the initials of Yerkin Yenlik",
+    "cta": "Contact me"
+  },
+  "education": {
+    "title": "Education",
+    "kbtu": {
+      "period": "2024 – present",
+      "name": "Kazakh-British Technical University (KBTU)",
+      "detail": "Information Systems, 3rd year (as of 2026)"
+    },
+    "school": {
+      "name": "Republican Physics and Mathematics School",
+      "detail": "Almaty"
+    }
+  },
+  "subjects": {
+    "title": "Completed subjects",
+    "pp": {
+      "name": "Programming Principles",
+      "desc": "An introductory course on the fundamentals of programming: variables, control flow, functions, basic data structures and problem solving."
+    },
+    "web": {
+      "name": "Web Development",
+      "desc": "A course on building websites and web applications with HTML, CSS and JavaScript, and on the basics of client–server interaction."
+    },
+    "db": {
+      "name": "Databases",
+      "desc": "A course on relational databases: data modelling, normalisation and writing SQL queries."
+    },
+    "oop": {
+      "name": "Object-Oriented Programming",
+      "desc": "A course on designing programs with classes and objects, including encapsulation, inheritance and polymorphism."
+    },
+    "calc": {
+      "name": "Calculus",
+      "desc": "A mathematics course on limits, derivatives and integrals, and their applications."
+    }
+  },
+  "achievements": {
+    "title": "Achievements and activities",
+    "awardsTitle": "Achievements",
+    "judo": "1st place in a club-level judo competition.",
+    "activitiesTitle": "Extracurricular activities",
+    "scolastica": "School club: helping pupils with mathematics.",
+    "journal": "SMM specialist of the school journal.",
+    "volunteersName": "Volunteers League of the Republican Physics and Mathematics School",
+    "volunteers": "Volunteer."
+  },
+  "hobbies": {
+    "title": "Hobbies",
+    "drawing": "Drawing",
+    "volleyball": "Volleyball",
+    "reading": "Reading books"
+  },
+  "projects": {
+    "title": "Projects",
+    "site": {
+      "name": "This personal website",
+      "desc": "A three-language website (Kazakh, Russian, English) built through a documented AI-assisted engineering process: requirements, design, implementation, testing and deployment."
+    },
+    "more": "More projects are coming soon."
+  },
+  "plans": {
+    "title": "Future plans",
+    "ba": "Build a career as a business analyst.",
+    "masters": "Continue my studies with a master's degree abroad."
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "The best way to reach me is by email."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "text": "This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz."
+  },
+  "form": {
+    "title": "Write a message",
+    "note": "Nothing is sent from this website: the form opens your own email app.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "subject": "Message from {name} via the personal website",
+    "handoff": "Your email app will open with the message ready to send.",
+    "errors": {
+      "summary": "Please correct the highlighted fields.",
+      "nameRequired": "Please enter your name.",
+      "nameLength": "Name must be 2–60 characters long.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address, e.g. name@example.com.",
+      "messageRequired": "Please enter a message.",
+      "messageLength": "Message must be 10–1000 characters long."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Yerkin Yenlik",
+    "updated": "Last updated: December 2026"
+  },
+  "notFound": {
+    "metaTitle": "Page not found — Yerkin Yenlik",
+    "metaDescription": "The requested page does not exist.",
+    "heading": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to Home"
+  },
+  "system": {
+    "langLoadError": "Could not load the language. Please try again."
+  }
+}

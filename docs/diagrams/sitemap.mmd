@@ -1,0 +1,17 @@
+graph TD
+    Root["https://&lt;subdomain&gt;.freedev.app"] --> Index["index.html (single page)"]
+    Root --> NotFound["404.html — custom error page"]
+
+    Index --> Home["#home — name, introduction, photo"]
+    Index --> Education["#education — KBTU, school"]
+    Index --> Subjects["#subjects — 5 completed subjects"]
+    Index --> Achievements["#achievements — judo, extracurricular"]
+    Index --> Hobbies["#hobbies"]
+    Index --> Projects["#projects"]
+    Index --> Plans["#plans — future plans"]
+    Index --> Contact["#contact — email, form, privacy statement"]
+
+    NotFound -->|"Back to Home"| Index
+
+    Header["Global header: navigation + KZ / RU / EN selector"] -.-> Index
+    Header -.-> NotFound
