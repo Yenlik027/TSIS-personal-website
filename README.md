@@ -69,7 +69,8 @@ Then open <http://localhost:8000>. The 404 page can be checked at <http://localh
 
 - **Code** (HTML, CSS, JavaScript, configuration): MIT — see [LICENSE](LICENSE).
 - **Texts, personal information and photo**: © 2026 Yerkin Yenlik, all rights reserved. They are not covered by the MIT licence.
-- **Noto Sans** font: SIL Open Font License 1.1 — see `fonts/OFL.txt`. Source: Google Noto Fonts project.
+- **Noto Sans** (body) and **Playfair Display** (headings) fonts: SIL Open Font License 1.1 — see `fonts/OFL.txt`. Sources: Google Fonts / Noto project. Until the WOFF2 files are added, the system font stack is used.
+- **Profile photo** (`images/profile.webp`): the author's own photo, resized to 720×960 WebP with all metadata removed.
 - **Icons** (menu, close, mail): simple inline SVG shapes drawn for this project; no third-party icon set is used.
 
 ## AI-assisted development

@@ -46,7 +46,7 @@
           <li><a href="#hobbies" data-i18n="nav.hobbies">Hobbies</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
           <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a class="nav-cta" href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -60,17 +60,56 @@
     <!-- FR-01, FR-16: Home -->
     <section id="home" class="section hero" aria-labelledby="home-title">
       <div class="container hero-inner">
-        <!-- Photo placeholder (OI-03). Replace with:
-             <img class="avatar" src="/images/profile.webp" width="200" height="200" alt="Portrait of Yerkin Yenlik" data-i18n-attr="alt:home.photoAlt"> -->
-        <div class="avatar avatar-placeholder" role="img" aria-label="Photo placeholder with the initials of Yerkin Yenlik" data-i18n-attr="aria-label:home.photoAlt">
-          <span aria-hidden="true">YY</span>
-        </div>
         <div class="hero-text">
-          <h1 id="home-title" data-i18n="home.title">Yerkin Yenlik</h1>
-          <p class="subtitle" data-i18n="home.subtitle">Information Systems student, 3rd year, KBTU</p>
-          <p data-i18n="home.intro">Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.</p>
-          <a class="button" href="#contact" data-i18n="home.cta">Contact me</a>
+          <p class="pill"><span class="pill-dot" aria-hidden="true"></span><span data-i18n="home.welcome">Welcome to my academic journey</span></p>
+          <h1 id="home-title" class="hero-title">
+            <span data-i18n="home.headlineBefore">Turning information into</span>
+            <em class="accent" data-i18n="home.headlineAccent">decisions</em>
+            <span data-i18n="home.headlineAfter"></span>
+          </h1>
+          <p class="hero-name"><strong data-i18n="home.title">Yerkin Yenlik</strong> · <span data-i18n="home.subtitle">Information Systems student, 3rd year, KBTU</span></p>
+          <p class="hero-intro" data-i18n="home.intro">Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.</p>
+          <div class="hero-actions">
+            <a class="button" href="#contact">
+              <span data-i18n="home.cta">Contact me</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="button button-outline" href="#education" data-i18n="home.cta2">View my education</a>
+          </div>
+          <dl class="stats">
+            <div class="stat">
+              <dt data-i18n="home.stats.yearLabel">year at KBTU</dt>
+              <dd data-i18n="home.stats.yearValue">3rd</dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="home.stats.langLabel">languages on this site</dt>
+              <dd>3</dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="home.stats.judoLabel">1st place in judo</dt>
+              <dd>2018</dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="home.stats.activitiesLabel">school activities</dt>
+              <dd>3</dd>
+            </div>
+          </dl>
         </div>
+
+        <!-- FR-16: profile photo (own photo, 720×960 WebP, no EXIF) -->
+        <figure class="hero-photo">
+          <img src="/images/profile.webp" width="720" height="960"
+               alt="Portrait of Yerkin Yenlik" data-i18n-attr="alt:home.photoAlt">
+          <figcaption class="badge-card">
+            <span class="badge-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5 M22 9v6" /></svg>
+            </span>
+            <span>
+              <strong data-i18n="home.badgeTitle">KBTU</strong>
+              <span class="badge-text" data-i18n="home.badgeText">Information Systems · 3rd year</span>
+            </span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 

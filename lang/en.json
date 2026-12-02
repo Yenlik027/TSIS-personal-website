@@ -24,11 +24,25 @@
     "contact": "Contact"
   },
   "home": {
+    "welcome": "Welcome to my academic journey",
+    "headlineBefore": "Turning information into",
+    "headlineAccent": "decisions",
+    "headlineAfter": "",
     "title": "Yerkin Yenlik",
     "subtitle": "Information Systems student, 3rd year, KBTU",
     "intro": "Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.",
-    "photoAlt": "Photo placeholder with the initials of Yerkin Yenlik",
-    "cta": "Contact me"
+    "photoAlt": "Portrait of Yerkin Yenlik",
+    "cta": "Contact me",
+    "cta2": "View my education",
+    "stats": {
+      "yearValue": "3rd",
+      "yearLabel": "year at KBTU",
+      "langLabel": "languages on this site",
+      "judoLabel": "1st place in judo",
+      "activitiesLabel": "school activities"
+    },
+    "badgeTitle": "KBTU",
+    "badgeText": "Information Systems · 3rd year"
   },
   "education": {
     "title": "Education",
