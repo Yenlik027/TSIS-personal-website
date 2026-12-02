@@ -1,138 +1,138 @@
 {
   "meta": {
-    "title": "Yerkin Yenlik — Information Systems student at KBTU",
-    "description": "Personal website of Yerkin Yenlik: education, completed subjects, activities and future plans."
+    "title": "Еркін Еңлік — ҚБТУ, «Ақпараттық жүйелер», 3-курс",
+    "description": "Еркін Еңліктің жеке сайты: білімі, оқыған пәндері, жетістіктері, сабақтан тыс белсенділігі және болашақ жоспарлары."
   },
   "site": {
-    "name": "Yerkin Yenlik"
+    "name": "Еркін Еңлік"
   },
   "lang": {
-    "label": "Choose language"
+    "label": "Тілді таңдау"
   },
   "nav": {
-    "skip": "Skip to main content",
-    "label": "Main navigation",
-    "menuOpen": "Open menu",
-    "menuClose": "Close menu",
-    "home": "Home",
-    "education": "Education",
-    "subjects": "Subjects",
-    "achievements": "Achievements",
-    "hobbies": "Hobbies",
-    "projects": "Projects",
-    "plans": "Plans",
-    "contact": "Contact"
+    "skip": "Негізгі мазмұнға өту",
+    "label": "Негізгі навигация",
+    "menuOpen": "Мәзірді ашу",
+    "menuClose": "Мәзірді жабу",
+    "home": "Басты бет",
+    "education": "Білім",
+    "subjects": "Пәндер",
+    "achievements": "Жетістіктер",
+    "hobbies": "Хобби",
+    "projects": "Жобалар",
+    "plans": "Жоспарлар",
+    "contact": "Байланыс"
   },
   "home": {
-    "title": "Yerkin Yenlik",
-    "subtitle": "Information Systems student, 3rd year, KBTU",
-    "intro": "Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.",
-    "photoAlt": "Photo placeholder with the initials of Yerkin Yenlik",
-    "cta": "Contact me"
+    "title": "Еркін Еңлік",
+    "subtitle": "«Ақпараттық жүйелер», 3-курс, ҚБТУ",
+    "intro": "Сәлем! Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Ақпараттық жүйелердің бизнес-шешімдер қабылдауға қалай көмектесетіні маған қызық, сондықтан бизнес-аналитик болуды жоспарлап отырмын. Бос уақытымда сурет саламын, волейбол ойнаймын және кітап оқимын.",
+    "photoAlt": "Еркін Еңліктің аты-жөнінің бас әріптері бар фотосурет орны",
+    "cta": "Маған хабарласу"
   },
   "education": {
-    "title": "Education",
+    "title": "Білім",
     "kbtu": {
-      "period": "2024 – present",
-      "name": "Kazakh-British Technical University (KBTU)",
-      "detail": "Information Systems, 3rd year (as of 2026)"
+      "period": "2024 – қазіргі уақыт",
+      "name": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
+      "detail": "Ақпараттық жүйелер, 3-курс (2026 жылғы жағдай бойынша)"
     },
     "school": {
-      "name": "Republican Physics and Mathematics School",
-      "detail": "Almaty"
+      "name": "Республикалық физика-математика мектебі",
+      "detail": "Алматы"
     }
   },
   "subjects": {
-    "title": "Completed subjects",
+    "title": "Оқыған пәндерім",
     "pp": {
-      "name": "Programming Principles",
-      "desc": "An introductory course on the fundamentals of programming: variables, control flow, functions, basic data structures and problem solving."
+      "name": "Бағдарламалау негіздері",
+      "desc": "Бағдарламалау негіздеріне арналған кіріспе курс: айнымалылар, басқару құрылымдары, функциялар, негізгі деректер құрылымдары және есептер шығару."
     },
     "web": {
-      "name": "Web Development",
-      "desc": "A course on building websites and web applications with HTML, CSS and JavaScript, and on the basics of client–server interaction."
+      "name": "Веб-әзірлеу",
+      "desc": "HTML, CSS және JavaScript көмегімен веб-сайттар мен веб-қосымшалар жасау, сондай-ақ клиент пен сервердің өзара әрекеттесу негіздері туралы курс."
     },
     "db": {
-      "name": "Databases",
-      "desc": "A course on relational databases: data modelling, normalisation and writing SQL queries."
+      "name": "Деректер қоры",
+      "desc": "Реляциялық деректер қорлары туралы курс: деректерді модельдеу, нормализация және SQL сұраныстарын жазу."
     },
     "oop": {
-      "name": "Object-Oriented Programming",
-      "desc": "A course on designing programs with classes and objects, including encapsulation, inheritance and polymorphism."
+      "name": "Объектіге бағытталған бағдарламалау",
+      "desc": "Кластар мен объектілер арқылы бағдарламаларды жобалау туралы курс: инкапсуляция, мұрагерлік және полиморфизм."
     },
     "calc": {
-      "name": "Calculus",
-      "desc": "A mathematics course on limits, derivatives and integrals, and their applications."
+      "name": "Математикалық талдау",
+      "desc": "Шектер, туындылар мен интегралдар және олардың қолданылуы туралы математикалық курс."
     }
   },
   "achievements": {
-    "title": "Achievements and activities",
-    "awardsTitle": "Achievements",
-    "judo": "1st place in a club-level judo competition.",
-    "activitiesTitle": "Extracurricular activities",
-    "scolastica": "School club: helping pupils with mathematics.",
-    "journal": "SMM specialist of the school journal.",
-    "volunteersName": "Volunteers League of the Republican Physics and Mathematics School",
-    "volunteers": "Volunteer."
+    "title": "Жетістіктер мен белсенділік",
+    "awardsTitle": "Жетістіктер",
+    "judo": "Дзюдодан клубтық деңгейдегі жарыста 1-орын.",
+    "activitiesTitle": "Сабақтан тыс белсенділік",
+    "scolastica": "Мектеп клубы: оқушыларға математикадан көмектесу.",
+    "journal": "Мектеп журналының SMM-маманы.",
+    "volunteersName": "РФММ еріктілер лигасы",
+    "volunteers": "Еріктілік қызмет."
   },
   "hobbies": {
-    "title": "Hobbies",
-    "drawing": "Drawing",
-    "volleyball": "Volleyball",
-    "reading": "Reading books"
+    "title": "Хобби",
+    "drawing": "Сурет салу",
+    "volleyball": "Волейбол",
+    "reading": "Кітап оқу"
   },
   "projects": {
-    "title": "Projects",
+    "title": "Жобалар",
     "site": {
-      "name": "This personal website",
-      "desc": "A three-language website (Kazakh, Russian, English) built through a documented AI-assisted engineering process: requirements, design, implementation, testing and deployment."
+      "name": "Осы жеке сайт",
+      "desc": "Жасанды интеллект көмегімен құжатталған инженерлік процесс арқылы жасалған үш тілді (қазақ, орыс және ағылшын) сайт: талаптар, жобалау, әзірлеу, тестілеу және орналастыру."
     },
-    "more": "More projects are coming soon."
+    "more": "Жаңа жобалар жақында қосылады."
   },
   "plans": {
-    "title": "Future plans",
-    "ba": "Build a career as a business analyst.",
-    "masters": "Continue my studies with a master's degree abroad."
+    "title": "Болашақ жоспарлар",
+    "ba": "Бизнес-аналитик ретінде мансап құру.",
+    "masters": "Шетелде магистратурада білімімді жалғастыру."
   },
   "contact": {
-    "title": "Contact",
-    "intro": "The best way to reach me is by email."
+    "title": "Байланыс",
+    "intro": "Менімен электрондық пошта арқылы байланысқан ыңғайлы."
   },
   "privacy": {
-    "title": "Privacy",
-    "text": "This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz."
+    "title": "Құпиялылық",
+    "text": "Бұл сайтта мен жариялауға таңдаған ақпарат қана орналастырылған: оқуым, қызметім, қызығушылықтарым мен жоспарларым. Телефон нөмірім, үй мекенжайым, бағаларым, жеке сәйкестендіру нөмірлерім мен жеке құжаттарым әдейі жарияланбайды. Сайт cookie файлдарын, аналитиканы немесе бақылау құралдарын пайдаланбайды, келушілер туралы деректерді жинамайды әрі сақтамайды; таңдалған тіл тек сіздің браузеріңізде сақталады, ал хостинг провайдері стандартты техникалық сервер журналдарын жүргізуі мүмкін. Байланыс формасы серверге ештеңе жібермейді: ол тек хабарламаңызбен бірге пошта қолданбаңызды ашады, ал жіберу-жібермеуді өзіңіз шешесіз. Сайт туралы сұрақтарыңыз болса, маған y_yerkin@kbtu.kz мекенжайына жазыңыз."
   },
   "form": {
-    "title": "Write a message",
-    "note": "Nothing is sent from this website: the form opens your own email app.",
-    "name": "Name",
-    "email": "Email",
-    "message": "Message",
-    "send": "Send",
-    "subject": "Message from {name} via the personal website",
-    "handoff": "Your email app will open with the message ready to send.",
+    "title": "Хабарлама жазу",
+    "note": "Бұл сайттан ештеңе жіберілмейді: форма сіздің пошта қолданбаңызды ашады.",
+    "name": "Атыңыз",
+    "email": "Электрондық пошта",
+    "message": "Хабарлама",
+    "send": "Жіберу",
+    "subject": "{name} жеке сайт арқылы жіберген хабарлама",
+    "handoff": "Пошта қолданбаңыз дайын хабарламамен ашылады.",
     "errors": {
-      "summary": "Please correct the highlighted fields.",
-      "nameRequired": "Please enter your name.",
-      "nameLength": "Name must be 2–60 characters long.",
-      "emailRequired": "Please enter your email address.",
-      "emailInvalid": "Please enter a valid email address, e.g. name@example.com.",
-      "messageRequired": "Please enter a message.",
-      "messageLength": "Message must be 10–1000 characters long."
+      "summary": "Белгіленген өрістерді түзетіңіз.",
+      "nameRequired": "Атыңызды енгізіңіз.",
+      "nameLength": "Аты 2–60 таңбадан тұруы керек.",
+      "emailRequired": "Электрондық пошта мекенжайын енгізіңіз.",
+      "emailInvalid": "Дұрыс электрондық пошта мекенжайын енгізіңіз, мысалы: name@example.com.",
+      "messageRequired": "Хабарлама жазыңыз.",
+      "messageLength": "Хабарлама 10–1000 таңбадан тұруы керек."
     }
   },
   "footer": {
-    "copyright": "© 2026 Yerkin Yenlik",
-    "updated": "Last updated: December 2026"
+    "copyright": "© 2026 Еркін Еңлік",
+    "updated": "Соңғы жаңарту: 2026 жылғы желтоқсан"
   },
   "notFound": {
-    "metaTitle": "Page not found — Yerkin Yenlik",
-    "metaDescription": "The requested page does not exist.",
-    "heading": "Page not found",
-    "text": "The page you are looking for does not exist or has been moved.",
-    "back": "Back to Home"
+    "metaTitle": "Бет табылмады — Еркін Еңлік",
+    "metaDescription": "Сұралған бет жоқ.",
+    "heading": "Бет табылмады",
+    "text": "Сіз іздеген бет жоқ немесе басқа орынға ауыстырылған.",
+    "back": "Басты бетке оралу"
   },
   "system": {
-    "langLoadError": "Could not load the language. Please try again."
+    "langLoadError": "Тілді жүктеу мүмкін болмады. Қайталап көріңіз."
   }
 }

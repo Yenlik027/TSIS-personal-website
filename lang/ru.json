@@ -1,138 +1,138 @@
 {
   "meta": {
-    "title": "Yerkin Yenlik — Information Systems student at KBTU",
-    "description": "Personal website of Yerkin Yenlik: education, completed subjects, activities and future plans."
+    "title": "Еркин Енлик — «Информационные системы», 3 курс, КБТУ",
+    "description": "Личный сайт Еркин Енлик: образование, пройденные дисциплины, достижения, внеучебная деятельность и планы на будущее."
   },
   "site": {
-    "name": "Yerkin Yenlik"
+    "name": "Еркин Енлик"
   },
   "lang": {
-    "label": "Choose language"
+    "label": "Выбор языка"
   },
   "nav": {
-    "skip": "Skip to main content",
-    "label": "Main navigation",
-    "menuOpen": "Open menu",
-    "menuClose": "Close menu",
-    "home": "Home",
-    "education": "Education",
-    "subjects": "Subjects",
-    "achievements": "Achievements",
-    "hobbies": "Hobbies",
-    "projects": "Projects",
-    "plans": "Plans",
-    "contact": "Contact"
+    "skip": "Перейти к основному содержанию",
+    "label": "Основная навигация",
+    "menuOpen": "Открыть меню",
+    "menuClose": "Закрыть меню",
+    "home": "Главная",
+    "education": "Образование",
+    "subjects": "Дисциплины",
+    "achievements": "Достижения",
+    "hobbies": "Хобби",
+    "projects": "Проекты",
+    "plans": "Планы",
+    "contact": "Контакты"
   },
   "home": {
-    "title": "Yerkin Yenlik",
-    "subtitle": "Information Systems student, 3rd year, KBTU",
-    "intro": "Hello! I am a third-year Information Systems student at Kazakh-British Technical University (KBTU). I am interested in how information systems support business decisions, and I plan to become a business analyst. Outside my studies, I enjoy drawing, volleyball and reading books.",
-    "photoAlt": "Photo placeholder with the initials of Yerkin Yenlik",
-    "cta": "Contact me"
+    "title": "Еркин Енлик",
+    "subtitle": "«Информационные системы», 3 курс, КБТУ",
+    "intro": "Привет! Я учусь на третьем курсе по специальности «Информационные системы» в Казахстанско-Британском техническом университете (КБТУ). Меня интересует, как информационные системы помогают принимать бизнес-решения, и я планирую стать бизнес-аналитиком. В свободное время я рисую, играю в волейбол и читаю книги.",
+    "photoAlt": "Место для фото с инициалами Еркин Енлик",
+    "cta": "Связаться со мной"
   },
   "education": {
-    "title": "Education",
+    "title": "Образование",
     "kbtu": {
-      "period": "2024 – present",
-      "name": "Kazakh-British Technical University (KBTU)",
-      "detail": "Information Systems, 3rd year (as of 2026)"
+      "period": "2024 – настоящее время",
+      "name": "Казахстанско-Британский технический университет (КБТУ)",
+      "detail": "Информационные системы, 3 курс (на 2026 год)"
     },
     "school": {
-      "name": "Republican Physics and Mathematics School",
-      "detail": "Almaty"
+      "name": "Республиканская физико-математическая школа",
+      "detail": "Алматы"
     }
   },
   "subjects": {
-    "title": "Completed subjects",
+    "title": "Пройденные дисциплины",
     "pp": {
-      "name": "Programming Principles",
-      "desc": "An introductory course on the fundamentals of programming: variables, control flow, functions, basic data structures and problem solving."
+      "name": "Основы программирования",
+      "desc": "Вводный курс по основам программирования: переменные, управляющие конструкции, функции, базовые структуры данных и решение задач."
     },
     "web": {
-      "name": "Web Development",
-      "desc": "A course on building websites and web applications with HTML, CSS and JavaScript, and on the basics of client–server interaction."
+      "name": "Веб-разработка",
+      "desc": "Курс о создании сайтов и веб-приложений с помощью HTML, CSS и JavaScript, а также об основах клиент-серверного взаимодействия."
     },
     "db": {
-      "name": "Databases",
-      "desc": "A course on relational databases: data modelling, normalisation and writing SQL queries."
+      "name": "Базы данных",
+      "desc": "Курс о реляционных базах данных: моделирование данных, нормализация и написание SQL-запросов."
     },
     "oop": {
-      "name": "Object-Oriented Programming",
-      "desc": "A course on designing programs with classes and objects, including encapsulation, inheritance and polymorphism."
+      "name": "Объектно-ориентированное программирование",
+      "desc": "Курс о проектировании программ с помощью классов и объектов: инкапсуляция, наследование и полиморфизм."
     },
     "calc": {
-      "name": "Calculus",
-      "desc": "A mathematics course on limits, derivatives and integrals, and their applications."
+      "name": "Математический анализ",
+      "desc": "Математический курс о пределах, производных и интегралах и их применении."
     }
   },
   "achievements": {
-    "title": "Achievements and activities",
-    "awardsTitle": "Achievements",
-    "judo": "1st place in a club-level judo competition.",
-    "activitiesTitle": "Extracurricular activities",
-    "scolastica": "School club: helping pupils with mathematics.",
-    "journal": "SMM specialist of the school journal.",
-    "volunteersName": "Volunteers League of the Republican Physics and Mathematics School",
-    "volunteers": "Volunteer."
+    "title": "Достижения и деятельность",
+    "awardsTitle": "Достижения",
+    "judo": "1-е место на клубных соревнованиях по дзюдо.",
+    "activitiesTitle": "Внеучебная деятельность",
+    "scolastica": "Школьный клуб: помощь ученикам по математике.",
+    "journal": "SMM-специалист школьного журнала.",
+    "volunteersName": "Лига волонтеров РФМШ",
+    "volunteers": "Волонтерская деятельность."
   },
   "hobbies": {
-    "title": "Hobbies",
-    "drawing": "Drawing",
-    "volleyball": "Volleyball",
-    "reading": "Reading books"
+    "title": "Хобби",
+    "drawing": "Рисование",
+    "volleyball": "Волейбол",
+    "reading": "Чтение книг"
   },
   "projects": {
-    "title": "Projects",
+    "title": "Проекты",
     "site": {
-      "name": "This personal website",
-      "desc": "A three-language website (Kazakh, Russian, English) built through a documented AI-assisted engineering process: requirements, design, implementation, testing and deployment."
+      "name": "Этот личный сайт",
+      "desc": "Сайт на трех языках (казахском, русском и английском), созданный в рамках задокументированного инженерного процесса с помощью ИИ: требования, проектирование, разработка, тестирование и развертывание."
     },
-    "more": "More projects are coming soon."
+    "more": "Новые проекты скоро появятся."
   },
   "plans": {
-    "title": "Future plans",
-    "ba": "Build a career as a business analyst.",
-    "masters": "Continue my studies with a master's degree abroad."
+    "title": "Планы на будущее",
+    "ba": "Построить карьеру бизнес-аналитика.",
+    "masters": "Продолжить обучение в магистратуре за рубежом."
   },
   "contact": {
-    "title": "Contact",
-    "intro": "The best way to reach me is by email."
+    "title": "Контакты",
+    "intro": "Лучше всего связаться со мной по электронной почте."
   },
   "privacy": {
-    "title": "Privacy",
-    "text": "This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz."
+    "title": "Конфиденциальность",
+    "text": "На этом сайте размещена только та информация, которую я выбираю для публикации: учеба, деятельность, интересы и планы. Номер телефона, домашний адрес, оценки, идентификационные номера и личные документы намеренно не публикуются. Сайт не использует cookie, аналитику или отслеживание, не собирает и не хранит данные посетителей; выбранный язык сохраняется только в вашем браузере, а хостинг-провайдер может вести стандартные технические журналы сервера. Форма обратной связи ничего не отправляет на сервер: она лишь открывает ваше почтовое приложение с вашим сообщением, и вы сами решаете, отправлять ли его. По вопросам о сайте пишите мне на y_yerkin@kbtu.kz."
   },
   "form": {
-    "title": "Write a message",
-    "note": "Nothing is sent from this website: the form opens your own email app.",
-    "name": "Name",
-    "email": "Email",
-    "message": "Message",
-    "send": "Send",
-    "subject": "Message from {name} via the personal website",
-    "handoff": "Your email app will open with the message ready to send.",
+    "title": "Написать сообщение",
+    "note": "С этого сайта ничего не отправляется: форма открывает ваше почтовое приложение.",
+    "name": "Имя",
+    "email": "Электронная почта",
+    "message": "Сообщение",
+    "send": "Отправить",
+    "subject": "Сообщение от {name} с личного сайта",
+    "handoff": "Откроется ваше почтовое приложение с готовым сообщением.",
     "errors": {
-      "summary": "Please correct the highlighted fields.",
-      "nameRequired": "Please enter your name.",
-      "nameLength": "Name must be 2–60 characters long.",
-      "emailRequired": "Please enter your email address.",
-      "emailInvalid": "Please enter a valid email address, e.g. name@example.com.",
-      "messageRequired": "Please enter a message.",
-      "messageLength": "Message must be 10–1000 characters long."
+      "summary": "Пожалуйста, исправьте отмеченные поля.",
+      "nameRequired": "Введите ваше имя.",
+      "nameLength": "Имя должно содержать от 2 до 60 символов.",
+      "emailRequired": "Введите адрес электронной почты.",
+      "emailInvalid": "Введите корректный адрес электронной почты, например name@example.com.",
+      "messageRequired": "Введите сообщение.",
+      "messageLength": "Сообщение должно содержать от 10 до 1000 символов."
     }
   },
   "footer": {
-    "copyright": "© 2026 Yerkin Yenlik",
-    "updated": "Last updated: December 2026"
+    "copyright": "© 2026 Еркин Енлик",
+    "updated": "Последнее обновление: декабрь 2026"
   },
   "notFound": {
-    "metaTitle": "Page not found — Yerkin Yenlik",
-    "metaDescription": "The requested page does not exist.",
-    "heading": "Page not found",
-    "text": "The page you are looking for does not exist or has been moved.",
-    "back": "Back to Home"
+    "metaTitle": "Страница не найдена — Еркин Енлик",
+    "metaDescription": "Запрашиваемая страница не существует.",
+    "heading": "Страница не найдена",
+    "text": "Страница, которую вы ищете, не существует или была перемещена.",
+    "back": "Вернуться на главную"
   },
   "system": {
-    "langLoadError": "Could not load the language. Please try again."
+    "langLoadError": "Не удалось загрузить язык. Попробуйте еще раз."
   }
 }
