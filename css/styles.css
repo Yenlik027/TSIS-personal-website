@@ -324,11 +324,30 @@ main:focus { outline: none; }
 
 /* ---------- Hero (FR-01, FR-16) ---------- */
 .hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   padding: 2.5rem 0 3.5rem;
+  background: #f4f7fa;
+}
+/* Own architectural lattice drawing, softly blurred (decorative) */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  z-index: -2;
+  background: url("/images/hero-lattice.svg") center / cover no-repeat;
+  filter: blur(3px);
+}
+/* Light veil so text keeps AA contrast over the pattern */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   background:
-    radial-gradient(ellipse at 85% 10%, #dff1ee 0, transparent 50%),
-    radial-gradient(ellipse at 0% 100%, #eef2f7 0, transparent 55%),
-    linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    linear-gradient(90deg, rgba(248, 250, 252, 0.93) 0%, rgba(248, 250, 252, 0.82) 45%, rgba(248, 250, 252, 0.35) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 70%, #ffffff 100%);
 }
 
 .hero-inner {
@@ -413,28 +432,24 @@ main:focus { outline: none; }
   align-self: center;
   width: min(100%, 20rem);
 }
+/* Framed "printed photo" look: thick white border, slight tilt, deep shadow */
 .hero-photo img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  border: 8px solid var(--color-surface);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow);
+  object-position: center 20%;
+  border: 12px solid var(--color-surface);
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgba(15, 31, 61, 0.08),
+    0 24px 60px rgba(15, 31, 61, 0.22);
+  transform: rotate(2deg);             /* static tilt, not an animation */
 }
-.hero-photo::before {                   /* offset teal frame behind the photo */
-  content: "";
-  position: absolute;
-  inset: 1.25rem -0.9rem -0.9rem 1.25rem;
-  z-index: -1;
-  border: 2px solid #9fd3cb;
-  border-radius: var(--radius-lg);
-}
-.hero-photo { isolation: isolate; }
 
 .badge-card {
   position: absolute;
-  right: -0.5rem;
-  bottom: 1.25rem;
+  right: -1.25rem;
+  bottom: 2rem;
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -713,15 +728,21 @@ main:focus { outline: none; }
   .site-menu a:hover { background: var(--color-bg-alt); }
   .site-menu .nav-cta { margin: 0 0 0 0.4rem; padding: 0.45rem 1.1rem; }
 
-  .hero { padding: 4.5rem 0 5rem; }
+  .hero {
+    display: flex;
+    align-items: center;
+    min-height: min(52rem, calc(100vh - var(--header-height)));
+    padding: 4rem 0 5rem;
+  }
   .hero-inner {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+    gap: 4rem;
   }
   .hero-text { flex: 1 1 0; max-width: 38rem; }
-  .hero-title { font-size: 3.5rem; }
-  .hero-photo { flex: 0 0 24rem; width: 24rem; }
+  .hero-title { font-size: 3.9rem; letter-spacing: -0.01em; }
+  .hero-photo { flex: 0 0 26rem; width: 26rem; }
 
   .card-grid { grid-template-columns: repeat(3, 1fr); }
   .contact-grid { grid-template-columns: 1fr 1fr; }
