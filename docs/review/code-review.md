@@ -30,3 +30,9 @@
 | Regression: form errors | Empty submit in RU shows «Введите ваше имя.»; after switching to EN the error is re-translated to "Please enter your name." |
 | Regression: failed requests | 0 |
 | Syntax | `node --check js/i18n.js` passes |
+
+## Deployment of the review changes (live site, 3 December 2026)
+
+- The first upload archive contained only `js/i18n.js`, but the instruction said to replace the whole `js/` folder, so `nav.js` and `form.js` were missing on the live site for a few minutes (menu and form not working). Found by checking every file on the live site after the upload; fixed by uploading all three scripts.
+- After the fix: `i18n.js`, `nav.js`, `form.js` return 200, 0 failed requests, the mobile menu opens (`aria-expanded="true"`), the empty form shows the Kazakh error «Атыңызды енгізіңіз.», and the new `i18n.js` (with the R-02 fix) and `styles.css?v=1.1` are served.
+- Lesson: an upload archive must be checked against the list of files that the instruction tells you to delete.
