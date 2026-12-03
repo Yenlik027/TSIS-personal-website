@@ -24,6 +24,7 @@
   const originals = new Map();        // element -> { text, attrs } (English from the HTML)
   let current = DEFAULT_LANG;
   let pending = null;                 // language currently being loaded
+  let requestId = 0;                  // increases with every switch; stale responses are ignored (R-02)
 
   /* ---------- helpers ---------- */
 
@@ -143,11 +144,15 @@
     }
     pending = code;
     updateSelector(code);
+    const myRequest = ++requestId;
 
     let dict;
     try {
       dict = await load(code);
     } catch (error) {
+      if (myRequest !== requestId) {
+        return false;                 // a newer click has taken over
+      }
       console.error("[i18n] Could not load language:", error);
       if (code === "en") {
         dict = {};                    // English is built into the HTML: fall back silently
@@ -157,6 +162,12 @@
         setStatusVisible(true);       // notice is shown in the current language
         return false;
       }
+    }
+
+    // R-02: if the visitor clicked another language while this file was loading,
+    // the newer click wins, even if this response arrives last.
+    if (myRequest !== requestId) {
+      return false;
     }
 
     apply(dict);
