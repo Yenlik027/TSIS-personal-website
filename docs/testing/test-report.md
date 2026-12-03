@@ -7,7 +7,9 @@
 - **Tool:** Claude Code (desktop app), model Claude Opus 5.5, built-in Chromium browser; Python 3 scripts for local checks
 - **Baseline:** requirements v1.1 (FR-01 – FR-16, NFR-01 – NFR-09, AC-01 – AC-18)
 
-Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not verified in this session — see "Checks to run manually").
+Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not verified).
+
+Manual checks M-01 – M-05 and the user test (section 7) were run by the author on 3 December 2026; screenshots are in the evidence file.
 
 ## 1. Executed test cases
 
@@ -23,7 +25,7 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | TC-08 | AC-11, AC-18, FR-14 | In KZ press "Жіберу" with empty fields | Submission blocked, 3 inline errors in Kazakh, summary shown, focus on first field | 3 Kazakh errors, summary «Белгіленген өрістерді түзетіңіз.», focus `cf-name`, `aria-invalid="true"`, `aria-describedby` set | Pass | Browser script output |
 | TC-09 | AC-11, FR-14 | Submit with name "A", email "aru@mail", message "short"; then 1001-char message, 61-char name, spaces-only name | Matching length / format errors each time | Length error for name and message, format error for email, required error for spaces-only name | Pass | Browser script output |
 | TC-10 | AC-11, FR-03 | With errors visible switch KZ → RU → EN | Visible errors re-translate | Errors and summary shown in KZ, then RU, then EN | Pass | Browser script output |
-| TC-11 | AC-17, FR-14 | Fill valid data and press Send | Email app opens with recipient, subject and body; no network request | Not executed: it would open the Mail app on the tester's computer | Not run | Manual test M-04 |
+| TC-11 | AC-17, FR-14 | Fill valid data and press Send | Email app opens with recipient, subject and body; no network request | Author's iPhone (Safari → Mail): draft opened with To `y_yerkin@kbtu.kz`, subject "Message from … via the personal website", message and signature in the body; nothing sent | Pass | M-04 screenshots |
 | TC-12 | AC-14, NFR-03 | Press Tab from the top of the page and through the hero and form | First stop is "Skip to main content"; every stop has a visible focus ring; logical order | Skip link is the first tabbable element and appears at the top when focused; focus ring 3 px solid orange (#c2410c); order hero buttons → email link → form fields | Pass | Browser script output, screenshot |
 | TC-13 | AC-15, AC-16, NFR-03 | Automated accessibility scan in the page | Every image has alt; every input has a label; every control has a name; one h1; landmarks present; no duplicate ids; no broken ARIA references; text contrast ≥ 4.5:1 (3:1 large) | 1 image with alt; 0 unlabeled inputs; 0 unnamed controls; 1 h1; header/nav/main/footer present; 0 duplicate ids; 0 broken references; 0 low-contrast texts | Pass | Browser script output |
 | TC-14 | FR-15 | Open https://yenlik-yerkin.freedev.app/this-page-does-not-exist | Custom 404 page, HTTP 404, in the saved language | HTTP 404, custom page «Бет табылмады» with «Басты бетке оралу» button | Pass | Screenshot |
@@ -34,7 +36,7 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | TC-19 | NFR-06 | List failed resource requests on page load | No missing assets | **4 × 404** for `/fonts/*.woff2` | Fail → fixed → **retest Pass** | Defect D-03 |
 | TC-20 | NFR-05 | Request `/css/`, `/.htaccess`, `/README.md` | No directory listing, configuration not readable | `/css/` → 403 Forbidden; `/.htaccess` request refused; README not served | Pass | Browser navigation |
 | TC-21 | NFR-08 | Repeat TC-02, TC-05, TC-08 in other browsers | Same behaviour | Chromium (built-in browser): Pass. Safari / Firefox not run | Partly run | Manual test |
-| TC-22 | AC-09, AC-15 | Lighthouse audit (mobile) | Performance ≥ 85, Accessibility ≥ 90 | Not available in this environment | Not run | Manual test |
+| TC-22 | AC-09, AC-15 | Lighthouse audit (mobile) | Performance ≥ 85, Accessibility ≥ 90 | Lighthouse 12 via PageSpeed Insights, mobile: Performance 98, Accessibility 100, Best Practices 77, SEO 100 | Pass | M-01 screenshot |
 
 ## 2. Automated checks
 
@@ -61,15 +63,15 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | AC-06 | FR-06 | TC-02 | Pass |
 | AC-07 | FR-07 | TC-02, content review | Pass |
 | AC-08 | NFR-01, FR-13 | TC-05, TC-06 | Pass |
-| AC-09 | NFR-06 | TC-22 | **Not run** (Lighthouse to be run by the author) |
-| AC-10 | FR-11 | TC-07 | Pass for link and privacy; opening the email app → M-04 |
+| AC-09 | NFR-06 | TC-22 | Pass (Performance 98) |
+| AC-10 | FR-11 | TC-07 | Pass (link, privacy text, email app opened in M-04) |
 | AC-11 | FR-14 | TC-08, TC-09, TC-10 | Pass |
 | AC-12 | FR-12 | TC-02 (privacy text in three languages) | Pass |
 | AC-13 | NFR-05 | TC-16 | Pass |
 | AC-14 | NFR-03 | TC-12 | Pass (full tab-through by a person recommended) |
-| AC-15 | NFR-03 | TC-13, TC-22 | Pass for alt texts; Lighthouse score **Not run** |
+| AC-15 | NFR-03 | TC-13, TC-22, M-03 | Pass (Lighthouse Accessibility 100, WAVE 0 errors) |
 | AC-16 | FR-16, NFR-04 | TC-13, metadata check | Pass |
-| AC-17 | FR-14 | TC-11 | **Not run** (manual M-04) |
+| AC-17 | FR-14 | TC-11 | Pass (M-04) |
 | AC-18 | NFR-03 | TC-08 | Pass for focus and live region; screen-reader announcement not tested |
 
 ## 4. Security and dependability review
@@ -88,6 +90,11 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 
 **InfinityFree limitations**
 - A JavaScript "browser check" can block automated tools that fetch the site by URL (validators, link checkers); upload the HTML files to the validator instead.
+- The same check is injected by the host in front of every first visit: a page that loads `/aes.js`, sets a `__test` cookie and redirects to `?i=1` (confirmed with `curl`). Consequences found in testing:
+  - Lighthouse Best Practices is 77 ("Does not use HTTPS — 1 insecure request", "Issues logged in DevTools"); both come from the host's check page, not from the site's files.
+  - The WAVE web service (by URL) evaluated the empty check page: 2 errors (no title, no language), AIM 7.3. The WAVE browser extension, which runs after the check, reports 0 errors on the real page.
+  - The site's own code sets no cookies, but the host sets the technical `__test` cookie. The privacy statement should mention this (open item, see D-11).
+  - This cannot be changed on the free plan; it is accepted as a hosting limitation.
 - PHP `mail()` is unreliable, which is one reason the form uses `mailto:`.
 - Shared free resources: occasional slowness or outages are possible; errors for blocked paths are shown on `errors.infinityfree.net`.
 - No control over TLS settings or server logs (mentioned in the privacy statement).
@@ -106,6 +113,9 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `4f65d34` | Pass |
 | D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `dbd3072` | Pass |
 
+| D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Proposed: solid `var(--color-surface)` background | — | Open (waiting for the author's decision) |
+| D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Proposed: add one sentence about the host's technical cookie in all three languages | — | Open |
+
 **Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
 ## 6. Checks to run manually (and what to record)
@@ -118,31 +128,37 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | M-04 | Valid form submission (AC-17) | On your own phone or computer fill in name, email and a 10+ character message, press Send | Screenshot of the email draft: recipient y_yerkin@kbtu.kz, subject and body filled |
 | M-05 | Other browsers (NFR-08) | Repeat language switch, mobile view and empty-form submission in **Safari** and **Firefox** (or phone browser) | Pass / fail per browser with a screenshot |
 
+### Results (3 December 2026)
+
+| ID | Result | Status |
+|---|---|---|
+| M-01 | PageSpeed Insights (Lighthouse), mobile: **Performance 98, Accessibility 100, Best Practices 77, SEO 100**. Best Practices is lowered by the host's injected check page (section 4) | Pass (targets ≥ 85 / ≥ 90 met) |
+| M-02 | W3C Nu HTML Checker (vnu 26.11.28), file upload: `index.html` and `404.html` — "No errors or warnings to show" | Pass |
+| M-03 | WAVE web service by URL: evaluated InfinityFree's check page, not the site (2 errors: no title, no language). WAVE browser extension in Chrome on the live site: **0 errors, 0 contrast errors, 0 alerts**, 11 features, AIM score 10/10 | Pass (extension) |
+| M-04 | iPhone, Safari: valid form opened the Mail app with recipient, subject and body filled | Pass |
+| M-05 | Desktop Safari (macOS) and Safari on iPhone: KZ / RU / EN switch, Kazakh letters, photo and mobile layout correct. Firefox not tested | Pass (Safari); Firefox Not run |
+
 ## 7. Manual user test (another person)
 
-### Script for the participant (Russian)
+The test was run remotely: the author sent the participant the link and four tasks in a messenger, and the participant reported back in writing. Times per task were not measured, which is a limitation of this test.
 
-> Привет! Я тестирую свой личный сайт. Пожалуйста, выполни задания ниже и рассказывай вслух, что делаешь. Я ничего не подсказываю, это проверка сайта, а не тебя.
-> Сайт: **https://yenlik-yerkin.freedev.app**
->
-> 1. Открой сайт **на телефоне** и скажи своими словами, кто я и где учусь.
-> 2. Переключи сайт на **казахский язык**, потом на **русский**.
-> 3. Найди, **какие предметы** я прошла. Сколько их?
-> 4. Найди, **в каком году** я заняла 1-е место по дзюдо.
-> 5. Открой **меню** и перейди в раздел **«Планы»**. Какие у меня планы?
-> 6. Попробуй **отправить сообщение** через форму, не заполнив поля. Что произошло? Потом заполни форму правильно и нажми «Отправить».
->
-> В конце: что было удобно, а что непонятно или неудобно?
+### Tasks sent to the participant (Russian, as sent)
 
-### Recording table (filled in by the author)
+> Помоги с учёбой, 5 минут: открой сайт https://yenlik-yerkin.freedev.app и сделай 4 вещи: 1) переключи на казахский, 2) найди, где я училась в школе, 3) найди мои хобби, 4) открой форму и нажми Send (не отправляй). Потом напиши, сколько примерно времени ушло на каждое, что было непонятно и что бы улучшила.
 
-| Task | Completed? (yes / with help / no) | Time | Problems / comments of the participant | My correction (and commit) |
+Follow-up questions: did all four work? did you have to search or think? phone or laptop? one thing to improve?
+
+### Results
+
+Participant: Participant 1 (a friend of the author, not involved in the project), device: phone, date: 3 December 2026.
+
+| Task | Completed? | Time | Problems / comments of the participant | My correction |
 |---|---|---|---|---|
-| U-1 Who I am and where I study | | | | |
-| U-2 Switch to KZ, then RU | | | | |
-| U-3 Number of completed subjects | | | | |
-| U-4 Year of the judo result | | | | |
-| U-5 Menu → Plans | | | | |
-| U-6 Form: empty, then valid | | | | |
+| U-1 Switch to Kazakh | Yes | not measured | none | — |
+| U-2 Find the school | Yes | not measured | none | — |
+| U-3 Find the hobbies | Yes | not measured | none | — |
+| U-4 Open the form and press Send | Yes | not measured | none | — |
 
-Participant: ______ (first name or "Participant 1"), device: ______, browser: ______, date: ______.
+Participant's comments (translated from Russian): "Everything works fast." "I didn't have to think: there is a menu where everything is visible, so it is clear and easy to find the information." "I like everything; nothing needs to be improved."
+
+**Conclusion:** 4 of 4 tasks completed without help on a phone; no usability problems reported, so no changes were made from this test. Limitations: one participant, remote and self-reported, no timing.
