@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="meta.title">Yerkin Yenlik — Information Systems student at KBTU</title>
   <meta name="description" content="Personal website of Yerkin Yenlik: education, completed subjects, activities and future plans." data-i18n-attr="content:meta.description">
@@ -20,12 +20,12 @@
 
       <div class="header-controls">
         <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
-          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KZ<span class="visually-hidden" lang="kk"> — Қазақша</span></button>
-          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU<span class="visually-hidden" lang="ru"> — Русский</span></button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN<span class="visually-hidden" lang="en"> — English</span></button>
+          <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KZ<span class="visually-hidden" lang="kk"> — Қазақша</span></button>
+          <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU<span class="visually-hidden" lang="ru"> — Русский</span></button>
+          <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" aria-pressed="true">EN<span class="visually-hidden" lang="en"> — English</span></button>
         </div>
 
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu"
+        <button type="button" class="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="site-menu"
                 aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu"
                 data-i18n-attr="aria-label:nav.menuOpen; data-label-open:nav.menuOpen; data-label-close:nav.menuClose">
           <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -58,7 +58,7 @@
 
   <main id="main" tabindex="-1">
     <!-- FR-01, FR-16: Home -->
-    <section id="home" class="section hero" aria-labelledby="home-title">
+    <section id="home" class="section hero" aria-labelledby="home-title" data-section="intro">
       <div class="container hero-inner">
         <div class="hero-text">
           <p class="pill"><span class="pill-dot" aria-hidden="true"></span><span data-i18n="home.welcome">Welcome to my academic journey</span></p>
@@ -114,7 +114,7 @@
     </section>
 
     <!-- FR-05: Education -->
-    <section id="education" class="section" aria-labelledby="education-title">
+    <section id="education" class="section" aria-labelledby="education-title" data-section="education">
       <div class="container">
         <h2 id="education-title" data-i18n="education.title">Education</h2>
         <ol class="timeline">
@@ -137,7 +137,7 @@
     </section>
 
     <!-- FR-06: Completed subjects -->
-    <section id="subjects" class="section section-alt" aria-labelledby="subjects-title">
+    <section id="subjects" class="section section-alt" aria-labelledby="subjects-title" data-section="subjects">
       <div class="container">
         <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
         <ul class="card-grid">
@@ -166,7 +166,7 @@
     </section>
 
     <!-- FR-07: Achievements and extracurricular activities -->
-    <section id="achievements" class="section" aria-labelledby="achievements-title">
+    <section id="achievements" class="section" aria-labelledby="achievements-title" data-section="activities">
       <div class="container">
         <h2 id="achievements-title" data-i18n="achievements.title">Achievements and activities</h2>
 
@@ -221,7 +221,7 @@
     </section>
 
     <!-- FR-09: Projects -->
-    <section id="projects" class="section" aria-labelledby="projects-title">
+    <section id="projects" class="section" aria-labelledby="projects-title" data-section="projects">
       <div class="container">
         <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
         <ul class="card-grid">
@@ -235,7 +235,7 @@
     </section>
 
     <!-- FR-10: Future plans -->
-    <section id="plans" class="section section-alt" aria-labelledby="plans-title">
+    <section id="plans" class="section section-alt" aria-labelledby="plans-title" data-section="plans">
       <div class="container">
         <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
         <ul class="plan-list">
@@ -246,7 +246,7 @@
     </section>
 
     <!-- FR-11, FR-12, FR-14: Contact, form and privacy -->
-    <section id="contact" class="section" aria-labelledby="contact-title">
+    <section id="contact" class="section" aria-labelledby="contact-title" data-section="contact">
       <div class="container contact-grid">
         <div>
           <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
@@ -258,8 +258,10 @@
             <a href="mailto:y_yerkin@kbtu.kz">y_yerkin@kbtu.kz</a>
           </p>
 
-          <h3 data-i18n="privacy.title">Privacy</h3>
-          <p class="privacy-text" data-i18n="privacy.text">This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site itself uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs and sets one technical cookie (__test) to protect the site from bots. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz.</p>
+          <div data-section="privacy">
+            <h3 data-i18n="privacy.title">Privacy</h3>
+            <p class="privacy-text" data-i18n="privacy.text">This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site itself uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs and sets one technical cookie (__test) to protect the site from bots. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz.</p>
+          </div>
         </div>
 
         <form id="contact-form" class="contact-form" novalidate
