@@ -148,3 +148,11 @@ Official names and the name order used everywhere.
 ## Verification sources
 
 Official names taken from the institutions; FR-05 and AC-05 updated.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 06, screenshot 1](../docs/evidence/ai-screenshots/exchange-06-01.jpg)
+![Exchange 06, screenshot 2](../docs/evidence/ai-screenshots/exchange-06-02.jpg)
+![Exchange 06, screenshot 3](../docs/evidence/ai-screenshots/exchange-06-03.jpg)

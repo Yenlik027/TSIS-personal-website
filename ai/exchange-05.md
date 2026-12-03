@@ -201,3 +201,21 @@ Chose contact mitigations M-01 + M-06 + M-07; enabled 2FA.
 ## Verification sources
 
 Checked each classified item against what is actually on the site (later test TC-07).
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 05, screenshot 1](../docs/evidence/ai-screenshots/exchange-05-01.jpg)
+![Exchange 05, screenshot 2](../docs/evidence/ai-screenshots/exchange-05-02.jpg)
+![Exchange 05, screenshot 3](../docs/evidence/ai-screenshots/exchange-05-03.jpg)
+![Exchange 05, screenshot 4](../docs/evidence/ai-screenshots/exchange-05-04.jpg)
+![Exchange 05, screenshot 5](../docs/evidence/ai-screenshots/exchange-05-05.jpg)
+![Exchange 05, screenshot 6](../docs/evidence/ai-screenshots/exchange-05-06.jpg)
+![Exchange 05, screenshot 7](../docs/evidence/ai-screenshots/exchange-05-07.jpg)
+![Exchange 05, screenshot 8](../docs/evidence/ai-screenshots/exchange-05-08.jpg)
+![Exchange 05, screenshot 9](../docs/evidence/ai-screenshots/exchange-05-09.jpg)
+![Exchange 05, screenshot 10](../docs/evidence/ai-screenshots/exchange-05-10.jpg)
+![Exchange 05, screenshot 11](../docs/evidence/ai-screenshots/exchange-05-11.jpg)
+![Exchange 05, screenshot 12](../docs/evidence/ai-screenshots/exchange-05-12.jpg)
+![Exchange 05, screenshot 13](../docs/evidence/ai-screenshots/exchange-05-13.jpg)

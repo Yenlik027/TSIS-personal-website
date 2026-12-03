@@ -88,3 +88,7 @@ Rejected and reverted; I prepared a clearer redesign prompt with my photo and an
 ## Verification sources
 
 Viewed the result in the browser on desktop and mobile.
+
+## Screenshots
+
+No screenshots were taken of this exchange; the exact prompt and complete response above are the record.

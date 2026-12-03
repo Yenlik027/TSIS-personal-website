@@ -60,6 +60,18 @@ Steps followed: create the hosting account and free subdomain → open the File 
 
 Phone screenshots (Russian and Kazakh versions, the form and the Mail draft) and the Lighthouse, W3C, WAVE and user-test screenshots are in [04_testing.md](04_testing.md#evidence-screenshots).
 
+### Author's screenshots of the live site and the hosting panel
+
+<div class="figure-row">
+<div class="figure half"><img src="evidence/live-404-kk.jpg" alt="Live 404 page in Kazakh"><p class="caption">Figure 6.5 — Live custom 404 page in Kazakh (author's browser).</p></div>
+<div class="figure half"><img src="evidence/live-404-en.jpg" alt="Live 404 page in English"><p class="caption">Figure 6.6 — The same page in English.</p></div>
+</div>
+
+<div class="figure">
+<img src="evidence/deploy-filemanager.jpg" alt="InfinityFree File Manager, htdocs">
+<p class="caption">Figure 6.7 — InfinityFree File Manager: deployed files in <code>htdocs</code> (index.html, 404.html, .htaccess, css, images, js, lang).</p>
+</div>
+
 ## Checks on hosted site
 
 - HTTP → HTTPS redirect, valid certificate, HSTS and the other security headers (TC-16, TC-18).

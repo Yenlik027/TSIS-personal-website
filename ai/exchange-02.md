@@ -95,3 +95,12 @@ Answered Q-09 – Q-11 in the next exchange.
 ## Verification sources
 
 Compared the change log with my answers.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 02, screenshot 1](../docs/evidence/ai-screenshots/exchange-02-01.jpg)
+![Exchange 02, screenshot 2](../docs/evidence/ai-screenshots/exchange-02-02.jpg)
+![Exchange 02, screenshot 3](../docs/evidence/ai-screenshots/exchange-02-03.jpg)
+![Exchange 02, screenshot 4](../docs/evidence/ai-screenshots/exchange-02-04.jpg)

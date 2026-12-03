@@ -133,3 +133,22 @@ First commit made; gaps planned for the next exchanges.
 ## Verification sources
 
 Checked in a browser at 1366 px and 375 px: layout, menu, language switch structure, saved language, failure notice, form validation, 404 page.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 08, screenshot 1](../docs/evidence/ai-screenshots/exchange-08-01.jpg)
+![Exchange 08, screenshot 2](../docs/evidence/ai-screenshots/exchange-08-02.jpg)
+![Exchange 08, screenshot 3](../docs/evidence/ai-screenshots/exchange-08-03.jpg)
+![Exchange 08, screenshot 4](../docs/evidence/ai-screenshots/exchange-08-04.jpg)
+![Exchange 08, screenshot 5](../docs/evidence/ai-screenshots/exchange-08-05.jpg)
+![Exchange 08, screenshot 6](../docs/evidence/ai-screenshots/exchange-08-06.jpg)
+![Exchange 08, screenshot 7](../docs/evidence/ai-screenshots/exchange-08-07.jpg)
+![Exchange 08, screenshot 8](../docs/evidence/ai-screenshots/exchange-08-08.jpg)
+![Exchange 08, screenshot 9](../docs/evidence/ai-screenshots/exchange-08-09.jpg)
+![Exchange 08, screenshot 10](../docs/evidence/ai-screenshots/exchange-08-10.jpg)
+![Exchange 08, screenshot 11](../docs/evidence/ai-screenshots/exchange-08-11.jpg)
+![Exchange 08, screenshot 12](../docs/evidence/ai-screenshots/exchange-08-12.jpg)
+![Exchange 08, screenshot 13](../docs/evidence/ai-screenshots/exchange-08-13.jpg)
+![Exchange 08, screenshot 14](../docs/evidence/ai-screenshots/exchange-08-14.jpg)

@@ -188,3 +188,14 @@ Decided on every finding (next exchange).
 ## Verification sources
 
 Each finding checked against the cited file and line.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 14, screenshot 1](../docs/evidence/ai-screenshots/exchange-14-01.jpg)
+![Exchange 14, screenshot 2](../docs/evidence/ai-screenshots/exchange-14-02.jpg)
+![Exchange 14, screenshot 3](../docs/evidence/ai-screenshots/exchange-14-03.jpg)
+![Exchange 14, screenshot 4](../docs/evidence/ai-screenshots/exchange-14-04.jpg)
+![Exchange 14, screenshot 5](../docs/evidence/ai-screenshots/exchange-14-05.jpg)
+![Exchange 14, screenshot 6](../docs/evidence/ai-screenshots/exchange-14-06.jpg)

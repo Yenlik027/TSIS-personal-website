@@ -571,3 +571,27 @@ Design approved; KBTU start year 2024; MIT licence for code.
 ## Verification sources
 
 All four diagrams render with Mermaid 10.9.1; wireframes now in docs/diagrams/.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 07, screenshot 1](../docs/evidence/ai-screenshots/exchange-07-01.jpg)
+![Exchange 07, screenshot 2](../docs/evidence/ai-screenshots/exchange-07-02.jpg)
+![Exchange 07, screenshot 3](../docs/evidence/ai-screenshots/exchange-07-03.jpg)
+![Exchange 07, screenshot 4](../docs/evidence/ai-screenshots/exchange-07-04.jpg)
+![Exchange 07, screenshot 5](../docs/evidence/ai-screenshots/exchange-07-05.jpg)
+![Exchange 07, screenshot 6](../docs/evidence/ai-screenshots/exchange-07-06.jpg)
+![Exchange 07, screenshot 7](../docs/evidence/ai-screenshots/exchange-07-07.jpg)
+![Exchange 07, screenshot 8](../docs/evidence/ai-screenshots/exchange-07-08.jpg)
+![Exchange 07, screenshot 9](../docs/evidence/ai-screenshots/exchange-07-09.jpg)
+![Exchange 07, screenshot 10](../docs/evidence/ai-screenshots/exchange-07-10.jpg)
+![Exchange 07, screenshot 11](../docs/evidence/ai-screenshots/exchange-07-11.jpg)
+![Exchange 07, screenshot 12](../docs/evidence/ai-screenshots/exchange-07-12.jpg)
+![Exchange 07, screenshot 13](../docs/evidence/ai-screenshots/exchange-07-13.jpg)
+![Exchange 07, screenshot 14](../docs/evidence/ai-screenshots/exchange-07-14.jpg)
+![Exchange 07, screenshot 15](../docs/evidence/ai-screenshots/exchange-07-15.jpg)
+![Exchange 07, screenshot 16](../docs/evidence/ai-screenshots/exchange-07-16.jpg)
+![Exchange 07, screenshot 17](../docs/evidence/ai-screenshots/exchange-07-17.jpg)
+![Exchange 07, screenshot 18](../docs/evidence/ai-screenshots/exchange-07-18.jpg)
+![Exchange 07, screenshot 19](../docs/evidence/ai-screenshots/exchange-07-19.jpg)

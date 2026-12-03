@@ -51,3 +51,7 @@ Updated references; enabled "Keep my email addresses private" on GitHub.
 ## Verification sources
 
 Fresh clone from GitHub: 0 commits with the personal email.
+
+## Screenshots
+
+No screenshots were taken of this exchange; the exact prompt and complete response above are the record.

@@ -153,3 +153,16 @@ Used as the plan; statuses updated at the end in docs/01_requirements.md.
 ## Verification sources
 
 Each backlog item links to FR / NFR / AC IDs.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 04, screenshot 1](../docs/evidence/ai-screenshots/exchange-04-01.jpg)
+![Exchange 04, screenshot 2](../docs/evidence/ai-screenshots/exchange-04-02.jpg)
+![Exchange 04, screenshot 3](../docs/evidence/ai-screenshots/exchange-04-03.jpg)
+![Exchange 04, screenshot 4](../docs/evidence/ai-screenshots/exchange-04-04.jpg)
+![Exchange 04, screenshot 5](../docs/evidence/ai-screenshots/exchange-04-05.jpg)
+![Exchange 04, screenshot 6](../docs/evidence/ai-screenshots/exchange-04-06.jpg)
+![Exchange 04, screenshot 7](../docs/evidence/ai-screenshots/exchange-04-07.jpg)
+![Exchange 04, screenshot 8](../docs/evidence/ai-screenshots/exchange-04-08.jpg)

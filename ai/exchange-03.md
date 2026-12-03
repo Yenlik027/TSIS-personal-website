@@ -151,3 +151,7 @@ Approved v1.0 for Checkpoint #01.
 ## Verification sources
 
 Checked the timeline consistency note (activities inside school years).
+
+## Screenshots
+
+No screenshots were taken of this exchange; the exact prompt and complete response above are the record.

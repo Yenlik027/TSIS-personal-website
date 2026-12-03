@@ -238,3 +238,24 @@ I answered Q-01 – Q-08 in the next exchange.
 ## Verification sources
 
 Checked every fact against my own information; nothing was invented.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 01, screenshot 1](../docs/evidence/ai-screenshots/exchange-01-01.jpg)
+![Exchange 01, screenshot 2](../docs/evidence/ai-screenshots/exchange-01-02.jpg)
+![Exchange 01, screenshot 3](../docs/evidence/ai-screenshots/exchange-01-03.jpg)
+![Exchange 01, screenshot 4](../docs/evidence/ai-screenshots/exchange-01-04.jpg)
+![Exchange 01, screenshot 5](../docs/evidence/ai-screenshots/exchange-01-05.jpg)
+![Exchange 01, screenshot 6](../docs/evidence/ai-screenshots/exchange-01-06.jpg)
+![Exchange 01, screenshot 7](../docs/evidence/ai-screenshots/exchange-01-07.jpg)
+![Exchange 01, screenshot 8](../docs/evidence/ai-screenshots/exchange-01-08.jpg)
+![Exchange 01, screenshot 9](../docs/evidence/ai-screenshots/exchange-01-09.jpg)
+![Exchange 01, screenshot 10](../docs/evidence/ai-screenshots/exchange-01-10.jpg)
+![Exchange 01, screenshot 11](../docs/evidence/ai-screenshots/exchange-01-11.jpg)
+![Exchange 01, screenshot 12](../docs/evidence/ai-screenshots/exchange-01-12.jpg)
+![Exchange 01, screenshot 13](../docs/evidence/ai-screenshots/exchange-01-13.jpg)
+![Exchange 01, screenshot 14](../docs/evidence/ai-screenshots/exchange-01-14.jpg)
+![Exchange 01, screenshot 15](../docs/evidence/ai-screenshots/exchange-01-15.jpg)
+![Exchange 01, screenshot 16](../docs/evidence/ai-screenshots/exchange-01-16.jpg)

@@ -105,3 +105,7 @@ Reflection kept with my own answers; release documents updated for the course st
 ## Verification sources
 
 SHA-256 comparison of live files; git ls-remote for the tag.
+
+## Screenshots
+
+No screenshots were taken of this exchange; the exact prompt and complete response above are the record.

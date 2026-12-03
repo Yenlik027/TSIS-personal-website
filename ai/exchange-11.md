@@ -141,3 +141,16 @@ Accepted after the second request.
 ## Verification sources
 
 Checked in KZ / RU / EN at 1366, 375 and 320 px; photo metadata removed and verified.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 11, screenshot 1](../docs/evidence/ai-screenshots/exchange-11-01.jpg)
+![Exchange 11, screenshot 2](../docs/evidence/ai-screenshots/exchange-11-02.jpg)
+![Exchange 11, screenshot 3](../docs/evidence/ai-screenshots/exchange-11-03.jpg)
+![Exchange 11, screenshot 4](../docs/evidence/ai-screenshots/exchange-11-04.jpg)
+![Exchange 11, screenshot 5](../docs/evidence/ai-screenshots/exchange-11-05.jpg)
+![Exchange 11, screenshot 6](../docs/evidence/ai-screenshots/exchange-11-06.jpg)
+![Exchange 11, screenshot 7](../docs/evidence/ai-screenshots/exchange-11-07.jpg)
+![Exchange 11, screenshot 8](../docs/evidence/ai-screenshots/exchange-11-08.jpg)

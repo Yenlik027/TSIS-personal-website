@@ -117,3 +117,11 @@ Fixes uploaded to the live site; I ran Lighthouse, W3C, WAVE, the phone form tes
 ## Verification sources
 
 Retests on the live site; screenshots in docs/evidence/.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 12, screenshot 1](../docs/evidence/ai-screenshots/exchange-12-01.jpg)
+![Exchange 12, screenshot 2](../docs/evidence/ai-screenshots/exchange-12-02.jpg)
+![Exchange 12, screenshot 3](../docs/evidence/ai-screenshots/exchange-12-03.jpg)

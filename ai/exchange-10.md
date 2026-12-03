@@ -124,3 +124,12 @@ Reviewed the texts; kept the suggested terms.
 ## Verification sources
 
 Key comparison script, browser check of all three languages, form errors and 404 page.
+
+## Screenshots
+
+Screenshots taken by the author of this exchange in the Claude Code desktop app (same text as above):
+
+![Exchange 10, screenshot 1](../docs/evidence/ai-screenshots/exchange-10-01.jpg)
+![Exchange 10, screenshot 2](../docs/evidence/ai-screenshots/exchange-10-02.jpg)
+![Exchange 10, screenshot 3](../docs/evidence/ai-screenshots/exchange-10-03.jpg)
+![Exchange 10, screenshot 4](../docs/evidence/ai-screenshots/exchange-10-04.jpg)
