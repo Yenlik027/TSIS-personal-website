@@ -114,7 +114,7 @@
   },
   "privacy": {
     "title": "Privacy",
-    "text": "This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz."
+    "text": "This website shares only the information I have chosen to make public: my studies, activities, interests and plans. My phone number, home address, grades, ID numbers and personal documents are intentionally not published. The site itself uses no cookies, analytics or tracking, and it does not collect or store visitor data; your language choice is saved only in your own browser, and the hosting provider may keep standard technical server logs and sets one technical cookie (__test) to protect the site from bots. The contact form does not send anything to a server: it only opens your own email app with your message, so you decide whether to send it. For any questions about this website, contact me at y_yerkin@kbtu.kz."
   },
   "form": {
     "title": "Write a message",

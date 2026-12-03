@@ -93,7 +93,7 @@ Manual checks M-01 – M-05 and the user test (section 7) were run by the author
 - The same check is injected by the host in front of every first visit: a page that loads `/aes.js`, sets a `__test` cookie and redirects to `?i=1` (confirmed with `curl`). Consequences found in testing:
   - Lighthouse Best Practices is 77 ("Does not use HTTPS — 1 insecure request", "Issues logged in DevTools"); both come from the host's check page, not from the site's files.
   - The WAVE web service (by URL) evaluated the empty check page: 2 errors (no title, no language), AIM 7.3. The WAVE browser extension, which runs after the check, reports 0 errors on the real page.
-  - The site's own code sets no cookies, but the host sets the technical `__test` cookie. The privacy statement should mention this (open item, see D-11).
+  - The site's own code sets no cookies, but the host sets the technical `__test` cookie. The privacy statement now mentions this (D-11).
   - This cannot be changed on the free plan; it is accepted as a hosting limitation.
 - PHP `mail()` is unreliable, which is one reason the form uses `mailto:`.
 - Shared free resources: occasional slowness or outages are possible; errors for blocked paths are shown on `errors.infinityfree.net`.
@@ -113,8 +113,8 @@ Manual checks M-01 – M-05 and the user test (section 7) were run by the author
 | D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `4f65d34` | Pass |
 | D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `dbd3072` | Pass |
 
-| D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Proposed: solid `var(--color-surface)` background | — | Open (waiting for the author's decision) |
-| D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Proposed: add one sentence about the host's technical cookie in all three languages | — | Open |
+| D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Solid `var(--color-surface)` background | FIXHASH | Pass locally (computed background `rgb(255, 255, 255)`); live after re-upload |
+| D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Privacy text now says the site itself uses no cookies and the host sets one technical `__test` cookie against bots (EN, RU, KZ) | FIXHASH | Pass locally in all three languages; live after re-upload |
 
 **Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
