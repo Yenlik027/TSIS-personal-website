@@ -1,7 +1,8 @@
 # Task 6 — Test report (testing, security and quality)
 
 - **System under test:** https://yenlik-yerkin.freedev.app (deployed on InfinityFree)
-- **Build tested:** commit `39dfb74` (live at test time); fixes in `186d1de`, `418ae8a`, `ae06452`
+- **Build tested:** commit `9e7de7b` (live at test time); fixes in `ee2b7a3`, `383e892`, `8a6c5a9`
+- **Note:** commit hashes in this report are the ones after the history rewrite for D-06
 - **Date:** 3 December 2026
 - **Tool:** Claude Code (desktop app), model Claude Opus 5.5, built-in Chromium browser; Python 3 scripts for local checks
 - **Baseline:** requirements v1.1 (FR-01 – FR-16, NFR-01 – NFR-09, AC-01 – AC-18)
@@ -44,7 +45,7 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | JSON language files | Parse + key comparison script (AGENTS.md) | All three parse; 96 identical keys; every key used in HTML exists; no unused keys |
 | Privacy / secret scan of tracked files | `grep` for phone numbers, 12-digit IIN, password, secret, API key, token, FTP credentials, private keys | No matches in content (only the words in comments / rules) |
 | Email addresses in tracked files | `grep` | Only `y_yerkin@kbtu.kz` (public, approved) and `name@example.com` (example in error text) |
-| Email addresses in commit metadata | `git log` | Personal Gmail in the first 5 commits → D-06 |
+| Email addresses in commit metadata | `git log` | Personal Gmail in the first 5 commits → D-06 (fixed: history rewritten) |
 | Photo metadata | Pillow | `profile.webp` 720×960, no EXIF / XMP / ICC metadata |
 | In-page accessibility scan | Browser script | See TC-13 |
 
@@ -76,10 +77,10 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | Area | Finding | Status |
 |---|---|---|
 | HTTPS | Free subdomain is covered by InfinityFree's system-wide certificate; `.htaccess` redirects HTTP → HTTPS | OK |
-| Security headers | CSP (`default-src 'self'`, `form-action 'self' mailto:`, `frame-ancestors 'none'`), nosniff, Referrer-Policy, X-Frame-Options DENY; HSTS added in `418ae8a` | OK (verified live) |
+| Security headers | CSP (`default-src 'self'`, `form-action 'self' mailto:`, `frame-ancestors 'none'`), nosniff, Referrer-Policy, X-Frame-Options DENY; HSTS added in `383e892` | OK (verified live) |
 | Input validation | Client-side only, but nothing is sent to a server: the form only builds a `mailto:` link with URL-encoded values, so there is no server-side attack surface | OK |
 | Secret handling | No credentials, tokens or keys in the repository or on the host; `.gitignore` excludes `.env`, FTP configs and original photos | OK |
-| Personal data | Only data classified Public in Task 2 is published; photo metadata removed. Personal email found in early commit metadata | D-06 (open) |
+| Personal data | Only data classified Public in Task 2 is published; photo metadata removed. Personal email removed from commit metadata | OK (D-06 fixed) |
 | Graceful failure | Failed language file keeps readable text and shows a notice (TC-15); custom 404 page (TC-14); without JavaScript the site stays readable in English and the form falls back to its mailto action | OK |
 | Directory listing / config files | Listing disabled (403); `.htaccess` not readable | OK |
 | Backup of source files | GitHub repository https://github.com/Yenlik027/TSIS-personal-website (full history) + local copy on the author's computer | OK |
@@ -96,14 +97,14 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | Defect ID | Found in test | Description | Severity | Fix | Commit | Retest result |
 |---|---|---|---|---|---|---|
 | D-01 | Task 5 browser check | Local preview server kept serving the old copy from the temporary folder, so translations looked missing | Low (test environment only, no code defect) | Restarted the local server from the Desktop project folder | — | Pass |
-| D-02 | Live-site check (narrow screen) | Kazakh word «айналдырамын» in the hero headline split into «айналдыра / мын» | Medium (readability, NFR-01) | Fluid headline size `clamp(1.75rem, 8.5vw, 2.4rem)`, `overflow-wrap: normal` | `39dfb74` | Pass at 320 / 375 px locally and on the live site |
-| D-03 | TC-19 | `@font-face` pointed to four font files that were never shipped → 4 × 404 per visit | Low (NFR-06, console errors) | Removed `@font-face`; system font stacks (DD-05 revised); README / LICENSE updated | `186d1de` | Pass — live site after re-upload: 0 failed requests (3 Dec 2026) |
-| D-04 | TC-18 | No `Strict-Transport-Security` header | Low (NFR-05) | Added `Strict-Transport-Security: max-age=31536000` | `418ae8a` | Pass — live header `strict-transport-security: max-age=31536000` (3 Dec 2026) |
-| D-05 | Code / documentation review | Form sequence and component diagrams described the Task 3 design (`t(key)`, Noto Sans), not the code | Low (documentation, traceability) | Diagrams updated to `data-msg-*` attributes and `i18n:change` events | `ae06452` | Pass (diagrams match the code) |
-| D-06 | Privacy scan of the repository | Personal Gmail address stored as author email in the first 5 public commits (classified "Omitted" in Task 2) | Medium (NFR-04, privacy) | New commits use the GitHub no-reply address. Old commits: decision needed (rewrite history or accept) | `186d1de` onwards | **Open** |
-| D-07 | Redesign check (1366 px) | Key-fact values misaligned when labels wrapped onto two lines | Low (visual) | `justify-content: flex-end` on stat items | `e47d3d8` | Pass |
-| D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `e47d3d8` | Pass |
-| D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `86d27f4` | Pass |
+| D-02 | Live-site check (narrow screen) | Kazakh word «айналдырамын» in the hero headline split into «айналдыра / мын» | Medium (readability, NFR-01) | Fluid headline size `clamp(1.75rem, 8.5vw, 2.4rem)`, `overflow-wrap: normal` | `9e7de7b` | Pass at 320 / 375 px locally and on the live site |
+| D-03 | TC-19 | `@font-face` pointed to four font files that were never shipped → 4 × 404 per visit | Low (NFR-06, console errors) | Removed `@font-face`; system font stacks (DD-05 revised); README / LICENSE updated | `ee2b7a3` | Pass — live site after re-upload: 0 failed requests (3 Dec 2026) |
+| D-04 | TC-18 | No `Strict-Transport-Security` header | Low (NFR-05) | Added `Strict-Transport-Security: max-age=31536000` | `383e892` | Pass — live header `strict-transport-security: max-age=31536000` (3 Dec 2026) |
+| D-05 | Code / documentation review | Form sequence and component diagrams described the Task 3 design (`t(key)`, Noto Sans), not the code | Low (documentation, traceability) | Diagrams updated to `data-msg-*` attributes and `i18n:change` events | `8a6c5a9` | Pass (diagrams match the code) |
+| D-06 | Privacy scan of the repository | Personal Gmail address stored as author email in the first 5 public commits (classified "Omitted" in Task 2) | Medium (NFR-04, privacy) | Repository set to the GitHub no-reply address; history rewritten with `git filter-branch` (author/committer email only, content unchanged) and force-pushed; commit hashes changed | all commits | Pass — 0 commits with the personal email on GitHub (3 Dec 2026) |
+| D-07 | Redesign check (1366 px) | Key-fact values misaligned when labels wrapped onto two lines | Low (visual) | `justify-content: flex-end` on stat items | `4f65d34` | Pass |
+| D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `4f65d34` | Pass |
+| D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `dbd3072` | Pass |
 
 **Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
