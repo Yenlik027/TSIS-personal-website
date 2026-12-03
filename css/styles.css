@@ -7,38 +7,11 @@
    Related requirements: NFR-01, NFR-03, NFR-06, NFR-09, DD-03, DD-05
    ========================================================================== */
 
-/* ---------- Fonts (DD-05): self-hosted, SIL OFL 1.1 ----------
-   Body:     /fonts/NotoSans-Regular.woff2, /fonts/NotoSans-Bold.woff2
-   Headings: /fonts/PlayfairDisplay-Bold.woff2, /fonts/PlayfairDisplay-BoldItalic.woff2
-   If a file is missing, the next font in the stack is used. */
-@font-face {
-  font-family: "Noto Sans";
-  src: url("/fonts/NotoSans-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Sans";
-  src: url("/fonts/NotoSans-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Playfair Display";
-  src: url("/fonts/PlayfairDisplay-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Playfair Display";
-  src: url("/fonts/PlayfairDisplay-BoldItalic.woff2") format("woff2");
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
+/* ---------- Fonts (DD-05, revised) ----------
+   System font stacks only: no font files are shipped, so there are no extra
+   requests and no 404 errors. Both stacks were checked with Kazakh letters.
+   To use self-hosted Noto Sans / Playfair Display later, add the WOFF2 files to
+   /fonts/ and declare them with @font-face at the top of this file. */
 
 /* ---------- Design tokens ---------- */
 :root {

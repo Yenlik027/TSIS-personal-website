@@ -30,5 +30,5 @@ The texts, personal information and photographs on the website are
 © 2026 Yerkin Yenlik. All rights reserved. They are not licensed under MIT
 and may not be reused without permission.
 
-Third-party components keep their own licences:
-- Noto Sans font — SIL Open Font License 1.1 (see fonts/OFL.txt)
+Third-party components: none are shipped (system fonts only, own SVG icons
+and drawings). If fonts are added later, they keep their own licences.

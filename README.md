@@ -29,7 +29,7 @@ js/form.js          Form validation and mailto hand-off
 lang/en.json        English strings
 lang/ru.json        Russian strings   (same keys as en.json)
 lang/kk.json        Kazakh strings    (same keys as en.json)
-fonts/              Self-hosted Noto Sans (WOFF2) + OFL.txt
+fonts/              (empty) place for optional self-hosted fonts
 images/             favicon.svg, profile.webp (photo, added later)
 docs/diagrams/      Mermaid sources: sitemap, sequence diagrams, component diagram
 docs/wireframes/    Desktop and mobile wireframes (PNG)
@@ -69,7 +69,7 @@ Then open <http://localhost:8000>. The 404 page can be checked at <http://localh
 
 - **Code** (HTML, CSS, JavaScript, configuration): MIT — see [LICENSE](LICENSE).
 - **Texts, personal information and photo**: © 2026 Yerkin Yenlik, all rights reserved. They are not covered by the MIT licence.
-- **Noto Sans** (body) and **Playfair Display** (headings) fonts: SIL Open Font License 1.1 — see `fonts/OFL.txt`. Sources: Google Fonts / Noto project. Until the WOFF2 files are added, the system font stack is used.
+- **Fonts:** system font stacks only (no font files shipped, no third-party requests). Self-hosted Noto Sans / Playfair Display (SIL OFL 1.1) can be added later in `fonts/`.
 - **Profile photo** (`images/profile.webp`): the author's own photo, resized to 720×960 WebP with all metadata removed.
 - **Icons** (menu, close, mail): simple inline SVG shapes drawn for this project; no third-party icon set is used.
 
