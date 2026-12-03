@@ -2,46 +2,46 @@ classDiagram
     class IndexPage {
         <<HTML document>>
         +header, nav, main, sections, footer
-        +data-i18n keys
-        +built-in English text
+        +data-i18n / data-i18n-attr keys
+        +data-msg-* error texts on inputs
+        +built-in English text (DD-04)
     }
     class NotFoundPage {
         <<HTML document>>
         +link back to Home
     }
     class Styles {
-        <<CSS>>
-        +responsive layout
+        <<CSS: styles.css>>
+        +responsive layout 320–1920 px
         +focus styles
-        +@font-face Noto Sans
+        +system font stacks
     }
     class I18n {
         <<JS module: i18n.js>>
-        -currentLang: string
+        -current: string
         -cache: Map
-        +init()
+        -originals: Map
         +setLanguage(code)
-        +t(key): string
+        +getLanguage()
         -load(code): Promise
         -apply(dict)
-        -save(code)
+        -storeLanguage(code)
     }
     class Nav {
         <<JS module: nav.js>>
-        +toggleMenu()
-        +closeOnLinkClick()
+        -setOpen(open)
+        -syncLabel()
     }
     class FormValidator {
         <<JS module: form.js>>
-        +onSubmit(event)
-        -validate(): errors
-        -showErrors(errors)
-        -retranslateErrors()
-        -openMailClient(data)
+        -check(input): string
+        -showError(input, attr)
+        -validateAll()
+        -buildMailto(): string
     }
     class LanguageFile {
         <<JSON: en / ru / kk>>
-        +meta, nav, home, form, system
+        +meta, nav, home, form, notFound, system
     }
     class LocalStorage {
         <<Browser API>>
@@ -61,6 +61,7 @@ classDiagram
     IndexPage ..> FormValidator : loads
     I18n --> LanguageFile : fetches
     I18n --> LocalStorage : reads / writes
-    FormValidator --> I18n : t(key) for messages
-    I18n --> FormValidator : notifies on language change
+    I18n --> IndexPage : translates text and attributes
+    I18n ..> FormValidator : event i18n:change
+    I18n ..> Nav : event i18n:change
     FormValidator --> MailClient : mailto hand-off

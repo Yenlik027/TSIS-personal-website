@@ -3,24 +3,27 @@ sequenceDiagram
     participant F as Form (index.html)
     participant J as form.js
     participant I as i18n.js
-    participant A as aria-live region
+    participant A as aria-live status
     participant M as Visitor's mail client
 
+    Note over F,I: i18n.js keeps data-msg-* attributes on the inputs<br/>translated into the current language
     V->>F: fill in name, email, message
     V->>F: press "Send"
     F->>J: submit event (novalidate)
     J->>J: preventDefault()
-    J->>J: validate name (2–60), email format, message (10–1000)
+    J->>J: check name (2–60), email format, message (10–1000), trimmed
     alt one or more fields invalid
-        J->>I: t("form.errors.emailInvalid") ...
-        I-->>J: message in current language
-        J->>F: show inline errors, aria-invalid="true", store data-error-key
-        J->>A: announce error summary
+        J->>F: read message from data-msg-required / -length / -invalid
+        J->>F: show inline errors, aria-invalid="true", remember data-msg-attr
+        J->>A: show summary from data-msg-summary
         J->>F: move focus to first invalid field
         F-->>V: submission blocked
+        V->>I: switches language
+        I-->>J: event "i18n:change"
+        J->>F: re-read data-msg-* and re-translate visible errors
     else all fields valid
         J->>J: build mailto:y_yerkin@kbtu.kz?subject=...&body=... (URL-encoded)
-        J->>A: announce "Your email app will open..."
+        J->>A: show handoff text from data-msg-handoff
         J->>M: window.location.href = mailto URL
         M-->>V: email draft opens, pre-filled
         Note over J,M: No network request from the page, no data stored
