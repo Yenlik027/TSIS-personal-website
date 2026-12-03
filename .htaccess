@@ -15,8 +15,8 @@ AddType image/webp .webp
 ErrorDocument 404 /404.html
 
 # Force HTTPS (NFR-05, AC-13).
-# Enable only AFTER the free SSL certificate is active in the InfinityFree panel,
-# otherwise visitors are redirected to an https:// address that does not work yet.
+# The free subdomain is covered by the host's certificate (verified 3 Dec 2026).
+# X-Forwarded-Proto is checked because InfinityFree terminates TLS at a proxy.
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteCond %{HTTPS} off
