@@ -2,7 +2,7 @@
 
 A three-language (Kazakh, Russian, English) personal website built for the KBTU Software Engineering assignment **TSIS #01 — Vibe-Coded Personal Website**. It presents education, completed subjects, achievements, extracurricular activities, hobbies, projects, future plans and a contact method.
 
-- **Live site:** `https://<subdomain>.freedev.app` *(to be added after deployment)*
+- **Live site:** https://yenlik-yerkin.freedev.app
 - **Hosting:** InfinityFree (free plan, free subdomain, HTTPS)
 - **Tech:** static HTML, CSS and vanilla JavaScript — no framework, no build step, no server-side code
 
@@ -29,10 +29,11 @@ js/form.js          Form validation and mailto hand-off
 lang/en.json        English strings
 lang/ru.json        Russian strings   (same keys as en.json)
 lang/kk.json        Kazakh strings    (same keys as en.json)
-fonts/              (empty) place for optional self-hosted fonts
-images/             favicon.svg, profile.webp (photo, added later)
+fonts/              (empty) place for optional self-hosted fonts — not uploaded
+images/             favicon.svg, profile.webp (author's photo), hero-lattice.svg (hero background)
 docs/diagrams/      Mermaid sources: sitemap, sequence diagrams, component diagram
-docs/wireframes/    Desktop and mobile wireframes (PNG)
+docs/testing/       Task 6 test report (test cases, defects, manual checks, user test)
+docs/wireframes/    placeholder; the desktop and mobile wireframes are in the project report (Task 3)
 AGENTS.md           Instructions for AI coding agents
 ```
 
@@ -58,12 +59,16 @@ Then open <http://localhost:8000>. The 404 page can be checked at <http://localh
 1. In the InfinityFree dashboard: **Hosting Accounts → Manage → File Manager → `htdocs`**.
 2. Delete the default files in `htdocs` (e.g. `index2.html`).
 3. Upload these files and folders so that `index.html` is directly inside `htdocs`:
-   `index.html`, `404.html`, `.htaccess`, `css/`, `js/`, `lang/`, `fonts/`, `images/`.
-   Do **not** upload `docs/`, `README.md`, `AGENTS.md`, `LICENSE`.
+   `index.html`, `404.html`, `.htaccess`, `css/`, `js/`, `lang/`, `images/`.
+   Do **not** upload `docs/`, `fonts/` (empty), `README.md`, `AGENTS.md`, `LICENSE`.
+   The File Manager's **Upload & Unzip** does not overwrite existing files: delete the old files in `htdocs` first.
    (Alternatively upload with an FTP client using the details from **FTP Details**.)
-4. Open **SSL Certificates** in the dashboard and issue a free certificate for the subdomain. Wait until it is active.
+4. HTTPS: a free InfinityFree subdomain (e.g. `*.freedev.app`) is already covered by the host's certificate; a separate certificate cannot and need not be issued. Just check that `https://` opens without a warning.
 5. Check `http://` → `https://` redirect, every language, the form and the mobile layout on the live URL.
-6. Tag the release in Git: `git tag v1.0 && git push --tags`.
+6. After changing `css/styles.css` or `lang/*.json`, raise the version in `?v=` (in both HTML files and `LANG_VERSION` in `js/i18n.js`) so returning visitors do not get cached copies.
+7. Tag the release in Git: `git tag v1.0 && git push --tags`.
+
+**Hosting note:** InfinityFree puts a JavaScript browser check in front of the site (it loads `/aes.js` and sets a technical `__test` cookie). It is part of the free hosting and cannot be turned off. It can block tools that check the site by URL (W3C validator, the WAVE website), so upload the HTML files or use the WAVE browser extension instead.
 
 ## Licences
 
