@@ -33,7 +33,7 @@ fonts/              (empty) place for optional self-hosted fonts — not uploade
 images/             favicon.svg, profile.webp (author's photo), hero-lattice.svg (hero background)
 docs/diagrams/      Mermaid sources: sitemap, sequence diagrams, component diagram
 docs/testing/       Task 6 test report (test cases, defects, manual checks, user test)
-docs/wireframes/    placeholder; the desktop and mobile wireframes are in the project report (Task 3)
+docs/wireframes/    Desktop and mobile wireframes: Excalidraw source + PNG exports (Task 3)
 AGENTS.md           Instructions for AI coding agents
 ```
 
