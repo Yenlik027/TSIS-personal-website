@@ -19,6 +19,7 @@
   const DEFAULT_LANG = "en";          // FR-04, Q-07: English for first-time visitors
   const STORAGE_KEY = "lang";
   const LANG_PATH = "/lang/";
+  const LANG_VERSION = "1.1";        // bump on every release so browsers fetch fresh files (R-04)
 
   const cache = new Map();            // language code -> dictionary object
   const originals = new Map();        // element -> { text, attrs } (English from the HTML)
@@ -87,7 +88,7 @@
     if (cache.has(code)) {
       return cache.get(code);
     }
-    const response = await fetch(LANG_PATH + code + ".json", { headers: { Accept: "application/json" } });
+    const response = await fetch(LANG_PATH + code + ".json?v=" + LANG_VERSION, { headers: { Accept: "application/json" } });
     if (!response.ok) {
       throw new Error("HTTP " + response.status + " for " + code + ".json");
     }
