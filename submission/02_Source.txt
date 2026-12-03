@@ -1,0 +1,2 @@
+Repository: https://github.com/Yenlik027/tsis01-24B031749
+Vibe platform project: none — Claude Code (Anthropic) desktop app, model Claude Opus 5.5, runs locally on the author's computer and has no public project page. Every AI exchange (exact prompt and complete response) is in the repository folder ai/ and in 03_AI_Evidence.pdf.

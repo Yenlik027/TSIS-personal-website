@@ -1,0 +1,17 @@
+URL: https://yenlik-yerkin.freedev.app
+Commit: v1.0 (full 40-character SHA: git rev-parse v1.0 — entered in the submission form)
+Test credentials: not required (the site has no login)
+Known limitations:
+- InfinityFree adds a JavaScript browser check and a technical "__test" cookie in front of the site (cannot be disabled on the free plan). It lowers Lighthouse Best Practices to 77 (Performance 98, Accessibility 100, SEO 100) and makes URL-based checkers (W3C by URL, the WAVE website) see the check page instead of the site.
+- The contact form uses mailto: and depends on an email app on the visitor's device; the site cannot confirm delivery. The email address is shown next to the form.
+- Without JavaScript the site is readable in English only and the language buttons do not work.
+- Tested in Chrome, desktop Safari and Safari on iPhone; Firefox and a real screen reader were not tested.
+- Scripts have no cache version parameter, so a returning visitor may keep an old script for a while after an update (CSS and language files are versioned).
+- Backlog from the code review: fallback text when no email app opens (R-03), hiding language buttons without JavaScript (R-06), language list built from the buttons (R-07).
+
+How to check the main features (2-3 minutes):
+1. Open the URL: English by default, HTTPS; http:// redirects to https://.
+2. Press KZ, RU, EN in the header: all text, the page title and <html lang> change; reload keeps the choice.
+3. Narrow the window or use a phone: the menu button opens the menu; choosing a section closes it.
+4. Contact form: press Send with empty fields -> translated inline errors and focus on the first field; valid data -> the email app opens with a ready message to y_yerkin@kbtu.kz.
+5. Open https://yenlik-yerkin.freedev.app/any-missing-page -> custom 404 page in the last chosen language.

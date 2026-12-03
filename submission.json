@@ -1,0 +1,24 @@
+{
+  "student_id": "24B031749",
+  "full_name": "Yerkin Yenlik",
+  "group": "Tuesday 16:00-19:00",
+  "site_url": "https://yenlik-yerkin.freedev.app",
+  "repo_url": "https://github.com/Yenlik027/tsis01-24B031749",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude Code (Anthropic) desktop app, model Claude Opus 5.5",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "InfinityFree adds a JavaScript browser check and a technical __test cookie in front of the site; it cannot be disabled on the free plan and lowers Lighthouse Best Practices to 77",
+    "The contact form uses mailto: and depends on an email app on the visitor's device; delivery cannot be confirmed",
+    "Without JavaScript the site is readable in English only and the language buttons do not work",
+    "Not tested in Firefox or with a real screen reader",
+    "Scripts have no cache version parameter, so returning visitors may keep an old script for a while after an update",
+    "Claude Code runs locally, so there is no public vibe-platform project URL"
+  ]
+}

@@ -1,0 +1,52 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Home: name, 2–4 sentence introduction and a visible language selector",high,1
+FR-02,FR,,KZ / RU / EN language selector on every page or section,high,1
+FR-03,FR,,"All text, labels, buttons, validation messages, <title>, meta description and <html lang> follow the selected language",high,2
+FR-04,FR,,English by default on the first visit; the selected language is remembered in localStorage,medium,1
+FR-05,FR,,"Education: KBTU, Information Systems, 3rd year; Republican Physics and Mathematics School, Almaty (2021–2024)",high,1
+FR-06,FR,,"Completed subjects: Programming Principles, Web Development, Databases, Object-Oriented Programming, Calculus, each with an accurate description",high,1
+FR-07,FR,,"Achievements & extracurricular: judo 1st place (2018); Scolastica, ""Bukhar Zhuray 36"" SMM, Volunteers League (2022–2024); proper names not translated",high,1
+FR-08,FR,,"Hobbies: drawing, volleyball, reading books",high,1
+FR-09,FR,,"Projects: honest ""coming soon"" message; this website listed as the first project",high,1
+FR-10,FR,,"Future plans: business analyst career, master's degree abroad",high,1
+FR-11,FR,,"Contact: mailto link and plain-text address y_yerkin@kbtu.kz; no phone number, address or social links",high,1
+FR-12,FR,,"Privacy statement: what is published, what is omitted, no visitor data collected",high,1
+FR-13,FR,,Navigation reaches every section in ≤ 1 click and collapses into a menu button on small screens,high,1
+FR-14,FR,,Client-side compose-message form with translated validation that opens the email client,high,2
+FR-15,FR,,Custom 404 page with a link back to Home,medium,2
+FR-16,FR,,"The student's own profile photo on Home, with alt text in the selected language",high,2
+NFR-01,NFR,,Responsiveness: Works from 320 to 1920 px with no horizontal scrolling; tested at 375 / 768 / 1366 / 1920 px,high,2
+NFR-02,NFR,,Usability: Any section and the language switch reachable in ≤ 1 click; an external tester completes the given tasks without help,high,2
+NFR-03,NFR,,Accessibility: WCAG 2.1 AA basics; Lighthouse Accessibility ≥ 90; contrast ≥ 4.5:1; full keyboard operation with visible focus,high,2
+NFR-04,NFR,,Privacy: 0 sensitive items published; photo contains no EXIF metadata,high,2
+NFR-05,NFR,,Security: 100 % HTTPS with HTTP→HTTPS redirect; 0 secrets in the repository; all form input validated,high,2
+NFR-06,NFR,,Performance: Lighthouse Performance (mobile) ≥ 85; page ≤ 1.5 MB; photo ≤ 150 KB,high,2
+NFR-07,NFR,,Maintainability: All UI text in en.json / ru.json / kk.json with identical keys; 0 W3C HTML errors; README present,high,2
+NFR-08,NFR,,"Compatibility: Latest Chrome, Firefox and Safari or Edge, desktop and mobile",high,2
+NFR-09,NFR,,Internationalisation: UTF-8 on every page; all Kazakh-specific letters render correctly on the deployed site,high,2
+US-01,US,FR-01,"As a recruiter, I want to see a short introduction on the Home page, so that I can understand who the student is within 30 seconds.",high,2
+US-02,US,FR-02,"As a visitor who prefers Kazakh, Russian or English, I want to switch the language from any section, so that I can read everything in the language I understand best.",high,2
+US-03,US,FR-05,"As a university admissions reviewer, I want to see the education history and completed subjects, so that I can evaluate the academic background.",high,1
+US-04,US,FR-07,"As a recruiter, I want to see achievements, activities, hobbies, projects and future plans, so that I can judge initiative and career direction.",high,1
+US-05,US,FR-13,"As a mobile user, I want the site to be readable and navigable on my phone, so that I can browse it without zooming.",high,1
+US-06,US,FR-11,"As a potential employer, I want a clear and safe way to contact the student, so that I can propose an internship.",high,2
+US-07,US,FR-12,"As the site owner, I want a privacy statement and no sensitive personal data on the site, so that my information stays protected.",high,1
+US-08,US,FR-03,"As a visitor using a keyboard or screen reader, I want accessible navigation and image descriptions, so that I can use the site without a mouse or without seeing images.",high,2
+AC-01,AC,US-01,"Given a visitor opens the root URL on a 1366 px screen, When the page finishes loading, Then the name, introduction, photo and KZ / RU / EN selector are visible without scrolling",high,2
+AC-02,AC,US-02,"Given a visitor is reading any section in Russian, When they select ""KZ"", Then all text and the tab title appear in Kazakh, <html lang> becomes kk, and the visitor stays on the same section",high,2
+AC-03,AC,US-02,"Given a first-time visitor opens the site / a visitor has chosen a language, When the page loads / they reload it, Then the site is in English / the chosen language is kept",high,2
+AC-04,AC,US-02,"Given the site is deployed on HTTPS, When the visitor views the Kazakh version, Then ә ғ қ ң ө ұ ү һ і render correctly, with no ""?"" or broken glyphs",high,2
+AC-05,AC,US-03,"Given a visitor is on the page, When they open ""Education"", Then KBTU, Information Systems, 3rd year and Republican Physics and Mathematics School, Almaty, 2021–2024 are shown",high,1
+AC-06,AC,US-03,"Given a visitor opens Completed Subjects, When the section loads, Then all five subjects are listed with descriptions in the selected language",high,1
+AC-07,AC,US-04,"Given a visitor opens Achievements, When the section loads, Then judo shows 2018, activities show 2022–2024, ""Bukhar Zhuray 36"" is identical in all languages, nothing is invented",high,1
+AC-08,AC,US-05,"Given a visitor opens the site at 375 px, When they scroll through every section, Then no horizontal scrolling, readable text, a working menu button",high,1
+AC-09,AC,US-05,"Given the deployed site is audited with Lighthouse (mobile), When the audit completes, Then Performance ≥ 85",high,1
+AC-10,AC,US-06,"Given a visitor opens Contact, When they use the email link, Then the email app opens addressed to y_yerkin@kbtu.kz; no phone, address or social links anywhere",high,2
+AC-11,AC,US-06,"Given a field is empty, too short, too long, or the email is invalid, When the visitor presses ""Send"", Then submission is blocked, inline errors appear in the selected language, and switching language re-translates visible errors",high,2
+AC-12,AC,US-07,"Given a visitor reads the privacy statement, When —, Then it lists what is published, what is omitted, and that no visitor data is collected",high,1
+AC-13,AC,US-07,"Given a visitor types the http:// URL, When the request is made, Then they are redirected to https:// with a valid certificate",high,1
+AC-14,AC,US-08,"Given a visitor uses only Tab and Enter, When they move through the page, Then every link, button, field and the selector receives visible focus and can be activated",high,2
+AC-15,AC,US-08,"Given the site is audited, When Lighthouse runs, Then Accessibility ≥ 90 and no image lacks alt text",high,2
+AC-16,AC,US-01,"Given the photo is shown, When the language changes / the file is inspected, Then the alt text is in the selected language; the file has no EXIF metadata",high,2
+AC-17,AC,US-06,"Given all fields are valid, When the visitor presses ""Send"", Then the email app opens with recipient, subject and body pre-filled; the page sends no network request",high,2
+AC-18,AC,US-08,"Given a validation error occurs, When the visitor submits, Then the error is announced and focus moves to the first invalid field",high,2
