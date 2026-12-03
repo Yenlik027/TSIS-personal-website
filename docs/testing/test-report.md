@@ -113,8 +113,8 @@ Manual checks M-01 – M-05 and the user test (section 7) were run by the author
 | D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `4f65d34` | Pass |
 | D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `dbd3072` | Pass |
 
-| D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Solid `var(--color-surface)` background | FIXHASH | Pass locally (computed background `rgb(255, 255, 255)`); live after re-upload |
-| D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Privacy text now says the site itself uses no cookies and the host sets one technical `__test` cookie against bots (EN, RU, KZ) | FIXHASH | Pass locally in all three languages; live after re-upload |
+| D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Solid `var(--color-surface)` background | `20114e4` | Pass locally (computed background `rgb(255, 255, 255)`); live after re-upload |
+| D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Privacy text now says the site itself uses no cookies and the host sets one technical `__test` cookie against bots (EN, RU, KZ) | `20114e4` | Pass locally in all three languages; live after re-upload |
 
 **Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
