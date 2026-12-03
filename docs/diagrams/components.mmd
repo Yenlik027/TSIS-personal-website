@@ -62,6 +62,6 @@ classDiagram
     I18n --> LanguageFile : fetches
     I18n --> LocalStorage : reads / writes
     I18n --> IndexPage : translates text and attributes
-    I18n ..> FormValidator : event i18n:change
-    I18n ..> Nav : event i18n:change
+    I18n ..> FormValidator : i18n change event
+    I18n ..> Nav : i18n change event
     FormValidator --> MailClient : mailto hand-off

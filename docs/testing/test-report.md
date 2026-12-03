@@ -115,6 +115,7 @@ Manual checks M-01 – M-05 and the user test (section 7) were run by the author
 
 | D-10 | M-04 / M-05 (iPhone screenshots) | Sticky header background is 96 % opaque (`rgba(255,255,255,0.96)`), so page text shows faintly through the header while scrolling | Low (visual) | Solid `var(--color-surface)` background | `20114e4` | Pass locally and on the live site after re-upload (3 Dec 2026) |
 | D-11 | M-01 / security review | Privacy text says the site uses no cookies, but InfinityFree adds the `__test` cookie | Low (accuracy of the privacy statement, NFR-04) | Privacy text now says the site itself uses no cookies and the host sets one technical `__test` cookie against bots (EN, RU, KZ) | `20114e4` | Pass locally and on the live site in all three languages (3 Dec 2026) |
+| D-12 | Report build (Mermaid render) | Component diagram failed to render: a second colon in the label `event i18n:change` breaks Mermaid class-diagram syntax | Low (documentation) | Label changed to "i18n change event"; all four diagrams parsed with Mermaid 10.9.1 | this commit | Pass |
 
 **Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
