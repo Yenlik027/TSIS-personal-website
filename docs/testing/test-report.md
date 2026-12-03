@@ -29,8 +29,8 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | TC-15 | FR-02, NFR-05 | Simulate a failed language-file request, then retry | Text stays readable, previous language stays selected, notice shown; next switch works and hides the notice | Text stayed English, EN still selected, notice «Could not load the language…» visible; retry switched to RU and hid the notice | Pass | Browser script output |
 | TC-16 | AC-13, NFR-05 | Open `http://yenlik-yerkin.freedev.app/` | Redirect to `https://` with a valid certificate | Final URL `https://yenlik-yerkin.freedev.app/`, page loaded without certificate warning | Pass | Browser navigation |
 | TC-17 | AC-04, NFR-09 | Switch the live site to KZ and inspect the text | Kazakh letters display correctly | ә ғ қ ң ө ұ ү і present and rendered; һ does not occur in the content | Pass | Screenshot, script output |
-| TC-18 | NFR-05 | Read response headers of the live page | Security headers present | CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options present; **HSTS missing** | Fail → fixed | Defect D-04 |
-| TC-19 | NFR-06 | List failed resource requests on page load | No missing assets | **4 × 404** for `/fonts/*.woff2` | Fail → fixed | Defect D-03 |
+| TC-18 | NFR-05 | Read response headers of the live page | Security headers present | CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options present; **HSTS missing** | Fail → fixed → **retest Pass** | Defect D-04 |
+| TC-19 | NFR-06 | List failed resource requests on page load | No missing assets | **4 × 404** for `/fonts/*.woff2` | Fail → fixed → **retest Pass** | Defect D-03 |
 | TC-20 | NFR-05 | Request `/css/`, `/.htaccess`, `/README.md` | No directory listing, configuration not readable | `/css/` → 403 Forbidden; `/.htaccess` request refused; README not served | Pass | Browser navigation |
 | TC-21 | NFR-08 | Repeat TC-02, TC-05, TC-08 in other browsers | Same behaviour | Chromium (built-in browser): Pass. Safari / Firefox not run | Partly run | Manual test |
 | TC-22 | AC-09, AC-15 | Lighthouse audit (mobile) | Performance ≥ 85, Accessibility ≥ 90 | Not available in this environment | Not run | Manual test |
@@ -76,7 +76,7 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 | Area | Finding | Status |
 |---|---|---|
 | HTTPS | Free subdomain is covered by InfinityFree's system-wide certificate; `.htaccess` redirects HTTP → HTTPS | OK |
-| Security headers | CSP (`default-src 'self'`, `form-action 'self' mailto:`, `frame-ancestors 'none'`), nosniff, Referrer-Policy, X-Frame-Options DENY; HSTS added in `418ae8a` | OK after re-upload |
+| Security headers | CSP (`default-src 'self'`, `form-action 'self' mailto:`, `frame-ancestors 'none'`), nosniff, Referrer-Policy, X-Frame-Options DENY; HSTS added in `418ae8a` | OK (verified live) |
 | Input validation | Client-side only, but nothing is sent to a server: the form only builds a `mailto:` link with URL-encoded values, so there is no server-side attack surface | OK |
 | Secret handling | No credentials, tokens or keys in the repository or on the host; `.gitignore` excludes `.env`, FTP configs and original photos | OK |
 | Personal data | Only data classified Public in Task 2 is published; photo metadata removed. Personal email found in early commit metadata | D-06 (open) |
@@ -97,13 +97,15 @@ Status values: **Pass** (verified), **Fail** (defect found), **Not run** (not ve
 |---|---|---|---|---|---|---|
 | D-01 | Task 5 browser check | Local preview server kept serving the old copy from the temporary folder, so translations looked missing | Low (test environment only, no code defect) | Restarted the local server from the Desktop project folder | — | Pass |
 | D-02 | Live-site check (narrow screen) | Kazakh word «айналдырамын» in the hero headline split into «айналдыра / мын» | Medium (readability, NFR-01) | Fluid headline size `clamp(1.75rem, 8.5vw, 2.4rem)`, `overflow-wrap: normal` | `39dfb74` | Pass at 320 / 375 px locally and on the live site |
-| D-03 | TC-19 | `@font-face` pointed to four font files that were never shipped → 4 × 404 per visit | Low (NFR-06, console errors) | Removed `@font-face`; system font stacks (DD-05 revised); README / LICENSE updated | `186d1de` | Locally: 0 missing references. Live: **pending re-upload** |
-| D-04 | TC-18 | No `Strict-Transport-Security` header | Low (NFR-05) | Added `Strict-Transport-Security: max-age=31536000` | `418ae8a` | **Pending re-upload** |
+| D-03 | TC-19 | `@font-face` pointed to four font files that were never shipped → 4 × 404 per visit | Low (NFR-06, console errors) | Removed `@font-face`; system font stacks (DD-05 revised); README / LICENSE updated | `186d1de` | Pass — live site after re-upload: 0 failed requests (3 Dec 2026) |
+| D-04 | TC-18 | No `Strict-Transport-Security` header | Low (NFR-05) | Added `Strict-Transport-Security: max-age=31536000` | `418ae8a` | Pass — live header `strict-transport-security: max-age=31536000` (3 Dec 2026) |
 | D-05 | Code / documentation review | Form sequence and component diagrams described the Task 3 design (`t(key)`, Noto Sans), not the code | Low (documentation, traceability) | Diagrams updated to `data-msg-*` attributes and `i18n:change` events | `ae06452` | Pass (diagrams match the code) |
 | D-06 | Privacy scan of the repository | Personal Gmail address stored as author email in the first 5 public commits (classified "Omitted" in Task 2) | Medium (NFR-04, privacy) | New commits use the GitHub no-reply address. Old commits: decision needed (rewrite history or accept) | `186d1de` onwards | **Open** |
 | D-07 | Redesign check (1366 px) | Key-fact values misaligned when labels wrapped onto two lines | Low (visual) | `justify-content: flex-end` on stat items | `e47d3d8` | Pass |
 | D-08 | Redesign check (375 px) | Header wrapped onto two rows on phones | Low (NFR-01) | Compact brand and language buttons below 600 px | `e47d3d8` | Pass |
 | D-09 | First version check (1366 px) | Photo placeholder squeezed into an oval next to long text | Low (visual) | `flex-shrink: 0` on the avatar | before `86d27f4` | Pass |
+
+**Observation (no fix needed now):** after the re-upload the browser first used its cached copy of `styles.css`, so returning visitors may see an old style for a short time after an update. A version parameter in the stylesheet link (e.g. `styles.css?v=2`) would avoid this.
 
 ## 6. Checks to run manually (and what to record)
 
